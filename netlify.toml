@@ -1,0 +1,9 @@
+# Netlify: wersja przeglądarkowa (dla jednego gracza) budowana z kodu silnika
+[build]
+  command = "python3 narzedzia/build_web.py"
+  publish = "web"
+
+[[headers]]
+  for = "/server/*"
+  [headers.values]
+    Cache-Control = "no-cache"

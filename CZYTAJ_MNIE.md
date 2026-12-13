@@ -2,7 +2,16 @@
 
 To silnik Tibia74-JS-Engine (Forby) z podmienioną zawartością. Mapa to autorska wyspa startowa, a nie oryginalny świat CipSoftu. Grafiki pochodzą z paczek Shade'a z Ostępów. Potwory, spawny i NPC są nowe. Statystyki, ceny i awans postaci wziąłem z TibiaWiki.
 
-## Uruchomienie (macOS)
+## Wersja w przeglądarce (Netlify) - dla jednego gracza
+Cały serwer gry działa w przeglądarce, w Web Workerze, więc nie potrzeba osobnego serwera. Netlify buduje tę wersję sam, według `netlify.toml`: polecenie `python3 narzedzia/build_web.py`, folder publikacji `web`.
+
+- **Konta i postacie:** zapisują się w pamięci tej przeglądarki (localStorage). Autozapis działa co 15 s i przy chowaniu karty.
+- **Domyślne konto:** 111111, hasło tibia. Własne konto założysz przyciskiem **Create Account**. Konto musi mieć min. 6 znaków, hasło też min. 6, a imię postaci składać się z liter.
+- **Test lokalny:** uruchom `python3 narzedzia/build_web.py`, potem `cd web && python3 -m http.server 8090`, i otwórz http://127.0.0.1:8090/
+
+Kod tej wersji jest w `web-src/`. `server-worker.js` uruchamia oryginalny serwer z `src/` i `data/` bez zmian w jego kodzie, a `offline.js` łączy z nim klienta.
+
+## Uruchomienie z serwerem (macOS)
 
 W Terminalu, w tym folderze:
 
