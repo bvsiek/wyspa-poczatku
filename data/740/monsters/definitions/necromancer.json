@@ -1,0 +1,132 @@
+{
+  "creatureStatistics": {
+    "name": "Necromancer",
+    "health": 580,
+    "maxHealth": 580,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 80,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 50,
+    "speed": 92,
+    "outfit": {
+      "id": 9
+    }
+  },
+  "fluidType": 0,
+  "experience": 580,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Your corpse will be mine!",
+        "Taste the sweetness of death!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2796,
+      "probability": 0.03
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 90
+    },
+    {
+      "id": 2483,
+      "probability": 0.2
+    },
+    {
+      "id": 2663,
+      "probability": 0.01
+    },
+    {
+      "id": 2195,
+      "probability": 0.003
+    },
+    {
+      "id": 2406,
+      "probability": 0.3
+    },
+    {
+      "id": 2423,
+      "probability": 0.02
+    },
+    {
+      "id": 2436,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a necromancer",
+    "race": "blood",
+    "armor": 50,
+    "defense": 40,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 1000,
+        "chance": 20,
+        "range": 1,
+        "min": -60,
+        "max": -100,
+        "attributes": {
+          "areaEffect": "redspark"
+        }
+      },
+      {
+        "name": "poison",
+        "interval": 1000,
+        "chance": 17,
+        "range": 7,
+        "min": -35,
+        "max": -95,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "poison"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 1000,
+        "chance": 25,
+        "min": 42,
+        "max": 68
+      }
+    ],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "invisible"
+    ],
+    "elements": {
+      "earthPercent": 100
+    },
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

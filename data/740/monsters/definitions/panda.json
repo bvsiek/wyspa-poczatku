@@ -1,0 +1,74 @@
+{
+  "creatureStatistics": {
+    "name": "Panda",
+    "health": 80,
+    "maxHealth": 80,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 18,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 8,
+    "speed": 78,
+    "outfit": {
+      "id": 123
+    }
+  },
+  "fluidType": 0,
+  "experience": 23,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grrrr",
+        "Groar"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2671,
+      "probability": 0.4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2666,
+      "probability": 0.7,
+      "min": 1,
+      "max": 4
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a panda",
+    "race": "blood",
+    "armor": 8,
+    "defense": 8,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 300
+  }
+}

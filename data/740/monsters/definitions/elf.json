@@ -1,0 +1,110 @@
+{
+  "creatureStatistics": {
+    "name": "Elf",
+    "health": 100,
+    "maxHealth": 100,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 18,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 6,
+    "speed": 95,
+    "outfit": {
+      "id": 62
+    }
+  },
+  "fluidType": 0,
+  "experience": 42,
+  "corpse": 2945,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Ulathil beia Thratha!",
+        "Bahaha aka!",
+        "You are not welcome here.",
+        "Flee as long as you can.",
+        "Death to the defilers!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2674,
+      "probability": 0.4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2544,
+      "probability": 0.14,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2484,
+      "probability": 0.22
+    },
+    {
+      "id": 2643,
+      "probability": 0.22
+    },
+    {
+      "id": 2482,
+      "probability": 0.3
+    },
+    {
+      "id": 2397,
+      "probability": 0.16
+    },
+    {
+      "id": 2511,
+      "probability": 0.26
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an elf",
+    "race": "blood",
+    "armor": 6,
+    "defense": 12,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 2000,
+        "chance": 5,
+        "range": 7,
+        "min": -15,
+        "max": -35,
+        "attributes": {
+          "shootEffect": "arrow"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 320
+  }
+}

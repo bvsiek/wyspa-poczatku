@@ -1,0 +1,134 @@
+{
+  "creatureStatistics": {
+    "name": "Hunter",
+    "health": 150,
+    "maxHealth": 150,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 19,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 8,
+    "speed": 105,
+    "outfit": {
+      "id": 163
+    }
+  },
+  "fluidType": 0,
+  "experience": 150,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 10,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Guess who we are hunting, hahaha!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2675,
+      "probability": 0.4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2690,
+      "probability": 0.22,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2147,
+      "probability": 0.003
+    },
+    {
+      "id": 2546,
+      "probability": 0.1,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2544,
+      "probability": 0.8,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2544,
+      "probability": 0.7,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "id": 2461,
+      "probability": 0.2
+    },
+    {
+      "id": 2460,
+      "probability": 0.1
+    },
+    {
+      "id": 2465,
+      "probability": 0.1
+    },
+    {
+      "id": 2649,
+      "probability": 0.28
+    },
+    {
+      "id": 2456,
+      "probability": 0.6
+    },
+    {
+      "id": 2201,
+      "probability": 0.06
+    },
+    {
+      "id": 2050,
+      "probability": 0.1
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a hunter",
+    "race": "blood",
+    "armor": 8,
+    "defense": 10,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 1000,
+        "chance": 50,
+        "range": 7,
+        "min": -50,
+        "max": -100,
+        "attributes": {
+          "shootEffect": "arrow"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 10
+    },
+    "summonCost": 530
+  }
+}

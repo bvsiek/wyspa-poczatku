@@ -1,0 +1,184 @@
+{
+  "creatureStatistics": {
+    "name": "Beholder",
+    "health": 260,
+    "maxHealth": 260,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 28,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 5,
+    "speed": 75,
+    "outfit": {
+      "id": 17
+    }
+  },
+  "fluidType": 0,
+  "experience": 170,
+  "corpse": 2908,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Eye for eye!",
+        "Here's looking at you!",
+        "Let me take a look at you!",
+        "You've got the look!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.9,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 20
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 16
+    },
+    {
+      "id": 2377,
+      "probability": 0.08
+    },
+    {
+      "id": 2397,
+      "probability": 0.18
+    },
+    {
+      "id": 2394,
+      "probability": 0.14
+    },
+    {
+      "id": 2512,
+      "probability": 0.06
+    },
+    {
+      "id": 2181,
+      "probability": 0.01
+    },
+    {
+      "id": 2509,
+      "probability": 0.08
+    },
+    {
+      "id": 2518,
+      "probability": 0.003
+    },
+    {
+      "id": 2175,
+      "probability": 0.1
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a beholder",
+    "race": "blood",
+    "armor": 5,
+    "defense": 20,
+    "spells": [
+      {
+        "name": "energy",
+        "interval": 1000,
+        "chance": 7,
+        "range": 7,
+        "min": -15,
+        "max": -45,
+        "attributes": {
+          "shootEffect": "energy"
+        }
+      },
+      {
+        "name": "fire",
+        "interval": 1000,
+        "chance": 7,
+        "range": 7,
+        "min": -25,
+        "max": -45,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "physical",
+        "interval": 1000,
+        "chance": 8,
+        "range": 7,
+        "min": -30,
+        "max": -50,
+        "attributes": {
+          "shootEffect": "death",
+          "areaEffect": "mortarea"
+        }
+      },
+      {
+        "name": "poison",
+        "interval": 1000,
+        "chance": 8,
+        "range": 7,
+        "min": -5,
+        "max": -45,
+        "attributes": {
+          "shootEffect": "poison"
+        }
+      },
+      {
+        "name": "lifedrain",
+        "interval": 1000,
+        "chance": 6,
+        "range": 7,
+        "min": -35,
+        "max": -45,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      },
+      {
+        "name": "manadrain",
+        "interval": 1000,
+        "chance": 5,
+        "range": 7,
+        "min": -5,
+        "max": -25,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

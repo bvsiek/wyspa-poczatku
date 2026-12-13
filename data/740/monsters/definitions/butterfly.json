@@ -1,0 +1,51 @@
+{
+  "creatureStatistics": {
+    "name": "Butterfly",
+    "health": 2,
+    "maxHealth": 2,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 0,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 0,
+    "speed": 160,
+    "outfit": {
+      "id": 10
+    }
+  },
+  "fluidType": 1,
+  "experience": 0,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 0,
+    "fleeHealth": 2,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a butterfly",
+    "race": "venom",
+    "armor": 0,
+    "defense": 14,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 2
+    },
+    "summonCost": 0
+  }
+}

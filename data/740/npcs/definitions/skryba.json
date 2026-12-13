@@ -31,7 +31,20 @@
       "job": "Pilnuje depozytow mieszkancow wyspy."
     },
     "trade": {
-      "items": []
+      "items": [
+        {
+          "name": "Parcel",
+          "id": 2595,
+          "price": 15,
+          "sell": true
+        },
+        {
+          "name": "Letter",
+          "id": 2597,
+          "price": 10,
+          "sell": true
+        }
+      ]
     },
     "farewells": [
       "bye",

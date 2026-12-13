@@ -65,19 +65,19 @@
         {
           "name": "Rope",
           "id": 2120,
-          "price": 45,
+          "price": 50,
           "sell": true
         },
         {
           "name": "Shovel",
           "id": 2554,
-          "price": 9,
+          "price": 20,
           "sell": true
         },
         {
           "name": "Backpack",
           "id": 1988,
-          "price": 9,
+          "price": 20,
           "sell": true
         },
         {
@@ -90,6 +90,12 @@
           "name": "Fishing Rod",
           "id": 2580,
           "price": 140,
+          "sell": true
+        },
+        {
+          "name": "Pick",
+          "id": 2553,
+          "price": 10,
           "sell": true
         }
       ]

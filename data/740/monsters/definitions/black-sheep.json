@@ -1,0 +1,65 @@
+{
+  "creatureStatistics": {
+    "name": "Black sheep",
+    "health": 20,
+    "maxHealth": 20,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 0,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 58,
+    "outfit": {
+      "id": 13
+    }
+  },
+  "fluidType": 0,
+  "experience": 0,
+  "corpse": 2914,
+  "behaviour": {
+    "type": 0,
+    "fleeHealth": 20,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Maeh"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.7,
+      "min": 1,
+      "max": 4
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a black sheep",
+    "race": "blood",
+    "armor": 1,
+    "defense": 2,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 20
+    },
+    "summonCost": 250
+  }
+}

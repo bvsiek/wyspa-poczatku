@@ -1,0 +1,95 @@
+{
+  "creatureStatistics": {
+    "name": "Orc warrior",
+    "health": 125,
+    "maxHealth": 125,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 50,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 8,
+    "speed": 95,
+    "outfit": {
+      "id": 7
+    }
+  },
+  "fluidType": 0,
+  "experience": 50,
+  "corpse": 2862,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 10,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grow truk grrrr.",
+        "Trak grrrr brik.",
+        "Alk!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.15
+    },
+    {
+      "id": 2148,
+      "probability": 0.65,
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": 2007,
+      "probability": 0.14
+    },
+    {
+      "id": 2464,
+      "probability": 0.15
+    },
+    {
+      "id": 2385,
+      "probability": 0.5
+    },
+    {
+      "id": 2411,
+      "probability": 0.003
+    },
+    {
+      "id": 2512,
+      "probability": 0.36
+    },
+    {
+      "id": 2530,
+      "probability": 0.01
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an orc warrior",
+    "race": "blood",
+    "armor": 8,
+    "defense": 14,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 10
+    },
+    "summonCost": 360
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "creatureStatistics": {
+    "name": "Witch",
+    "health": 300,
+    "maxHealth": 300,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 26,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 8,
+    "speed": 102,
+    "outfit": {
+      "id": 54
+    }
+  },
+  "fluidType": 0,
+  "experience": 120,
+  "corpse": 3065,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 30,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Horax pokti!",
+        "Hihihihi!",
+        "Herba budinia ex!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2696,
+      "probability": 0.8
+    },
+    {
+      "id": 2687,
+      "probability": 0.6,
+      "min": 1,
+      "max": 8
+    },
+    {
+      "id": 2148,
+      "probability": 0.2,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "id": 2800,
+      "probability": 0.18
+    },
+    {
+      "id": 2551,
+      "probability": 0.4
+    },
+    {
+      "id": 2129,
+      "probability": 0.2
+    },
+    {
+      "id": 2651,
+      "probability": 0.4
+    },
+    {
+      "id": 2654,
+      "probability": 0.5
+    },
+    {
+      "id": 2643,
+      "probability": 0.5
+    },
+    {
+      "id": 2405,
+      "probability": 0.8
+    },
+    {
+      "id": 2402,
+      "probability": 0.01
+    },
+    {
+      "id": 2185,
+      "probability": 0.02
+    },
+    {
+      "id": 2199,
+      "probability": 0.05
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a witch",
+    "race": "blood",
+    "armor": 8,
+    "defense": 12,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 1000,
+        "chance": 20,
+        "range": 7,
+        "min": -25,
+        "max": -55,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 1000,
+        "chance": 13,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "energy",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 30
+    },
+    "summonCost": 0
+  }
+}

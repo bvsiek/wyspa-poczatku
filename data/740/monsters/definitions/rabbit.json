@@ -25,14 +25,38 @@
   },
   "loot": [
     {
+      "id": 2684,
+      "probability": 0.2
+    },
+    {
       "id": 2666,
       "probability": 0.85,
       "min": 1,
       "max": 2
-    },
-    {
-      "id": 2684,
-      "probability": 0.1
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a rabbit",
+    "race": "blood",
+    "armor": 1,
+    "defense": 2,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 220
+  }
 }

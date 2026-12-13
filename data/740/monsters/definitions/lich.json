@@ -1,0 +1,190 @@
+{
+  "creatureStatistics": {
+    "name": "Lich",
+    "health": 880,
+    "maxHealth": 880,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 100,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 50,
+    "speed": 105,
+    "outfit": {
+      "id": 99
+    }
+  },
+  "fluidType": 2,
+  "experience": 900,
+  "corpse": 3025,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Death awaits all!",
+        "Doomed be the living!",
+        "Death and Decay!",
+        "You will endure agony beyond thy death!",
+        "Come to me my children!",
+        "Pain sweet pain!",
+        "Thy living flesh offends me!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 40
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 80
+    },
+    {
+      "id": 2143,
+      "probability": 0.05
+    },
+    {
+      "id": 2144,
+      "probability": 0.1
+    },
+    {
+      "id": 2178,
+      "probability": 0.01
+    },
+    {
+      "id": 2237,
+      "probability": 0.4
+    },
+    {
+      "id": 2479,
+      "probability": 0.01
+    },
+    {
+      "id": 2171,
+      "probability": 0.003
+    },
+    {
+      "id": 2656,
+      "probability": 0.003
+    },
+    {
+      "id": 2401,
+      "probability": 0.6
+    },
+    {
+      "id": 2535,
+      "probability": 0.003
+    },
+    {
+      "id": 2175,
+      "probability": 0.2
+    },
+    {
+      "id": 2214,
+      "probability": 0.02
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a lich",
+    "race": "undead",
+    "armor": 50,
+    "defense": 60,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 4,
+        "range": 1,
+        "min": -50,
+        "max": -250,
+        "attributes": {
+          "areaEffect": "blueshimmer"
+        }
+      },
+      {
+        "name": "paralyze_lich",
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 17,
+        "radius": 3,
+        "target": 0,
+        "min": -120,
+        "max": -200,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 9,
+        "length": 8,
+        "spread": 0,
+        "min": -100,
+        "max": -200,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      },
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 9,
+        "length": 8,
+        "spread": 0,
+        "min": -300,
+        "max": -400,
+        "attributes": {
+          "areaEffect": "greenspark"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 17,
+        "min": 50,
+        "max": 150
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

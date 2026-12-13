@@ -1,0 +1,170 @@
+{
+  "creatureStatistics": {
+    "name": "Black knight",
+    "health": 1800,
+    "maxHealth": 1800,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 294,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 42,
+    "speed": 195,
+    "outfit": {
+      "id": 165
+    }
+  },
+  "fluidType": 0,
+  "experience": 1600,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "By Bolg's Blood!",
+        "You're no match for me!",
+        "NO MERCY!",
+        "NO PRISONERS!",
+        "MINE!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.444,
+      "min": 1,
+      "max": 90
+    },
+    {
+      "id": 2148,
+      "probability": 0.666,
+      "min": 1,
+      "max": 60
+    },
+    {
+      "id": 2691,
+      "probability": 0.4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2120,
+      "probability": 0.3
+    },
+    {
+      "id": 2490,
+      "probability": 0.04
+    },
+    {
+      "id": 2457,
+      "probability": 0.2
+    },
+    {
+      "id": 2478,
+      "probability": 0.26
+    },
+    {
+      "id": 2463,
+      "probability": 0.2
+    },
+    {
+      "id": 2133,
+      "probability": 0.016
+    },
+    {
+      "id": 2475,
+      "probability": 0.1
+    },
+    {
+      "id": 2195,
+      "probability": 0.01
+    },
+    {
+      "id": 2477,
+      "probability": 0.02
+    },
+    {
+      "id": 2489,
+      "probability": 0.04
+    },
+    {
+      "id": 2476,
+      "probability": 0.02
+    },
+    {
+      "id": 2377,
+      "probability": 0.2
+    },
+    {
+      "id": 2430,
+      "probability": 0.05
+    },
+    {
+      "id": 2414,
+      "probability": 0.006
+    },
+    {
+      "id": 2417,
+      "probability": 0.14
+    },
+    {
+      "id": 2381,
+      "probability": 0.26
+    },
+    {
+      "id": 2389,
+      "probability": 0.6,
+      "min": 1,
+      "max": 3
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a black knight",
+    "race": "blood",
+    "armor": 42,
+    "defense": 160,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "min": -145,
+        "max": -185,
+        "attributes": {
+          "shootEffect": "spear"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

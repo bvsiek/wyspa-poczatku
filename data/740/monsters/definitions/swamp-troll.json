@@ -1,0 +1,87 @@
+{
+  "creatureStatistics": {
+    "name": "Swamp troll",
+    "health": 55,
+    "maxHealth": 55,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 18,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 6,
+    "speed": 64,
+    "outfit": {
+      "id": 76
+    }
+  },
+  "fluidType": 1,
+  "experience": 25,
+  "corpse": 2995,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grrrr",
+        "Groar!",
+        "Me strong! Me ate spinach!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2667,
+      "probability": 0.6
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 2643,
+      "probability": 0.2
+    },
+    {
+      "id": 2379,
+      "probability": 0.6
+    },
+    {
+      "id": 2580,
+      "probability": 0.003
+    },
+    {
+      "id": 2050,
+      "probability": 0.15
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a swamp troll",
+    "race": "venom",
+    "armor": 6,
+    "defense": 10,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 320
+  }
+}

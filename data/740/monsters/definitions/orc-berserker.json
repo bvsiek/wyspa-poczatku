@@ -1,0 +1,99 @@
+{
+  "creatureStatistics": {
+    "name": "Orc berserker",
+    "health": 210,
+    "maxHealth": 210,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 195,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 12,
+    "speed": 125,
+    "outfit": {
+      "id": 8
+    }
+  },
+  "fluidType": 0,
+  "experience": 195,
+  "corpse": 2864,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "KRAK ORRRRRRK!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2671,
+      "probability": 0.34
+    },
+    {
+      "id": 2148,
+      "probability": 0.55,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2464,
+      "probability": 0.2
+    },
+    {
+      "id": 2458,
+      "probability": 0.22
+    },
+    {
+      "id": 2381,
+      "probability": 0.14
+    },
+    {
+      "id": 2378,
+      "probability": 0.12
+    },
+    {
+      "id": 2044,
+      "probability": 0.07
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an orc berserker",
+    "race": "blood",
+    "armor": 12,
+    "defense": 12,
+    "spells": [],
+    "defenseSpells": [
+      {
+        "name": "haste_orcberserker",
+        "interval": 2000,
+        "chance": 9
+      }
+    ],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {
+      "earthPercent": 100
+    },
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 590
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "creatureStatistics": {
+    "name": "Dwarf guard",
+    "health": 245,
+    "maxHealth": 245,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 127,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 15,
+    "speed": 103,
+    "outfit": {
+      "id": 70
+    }
+  },
+  "fluidType": 0,
+  "experience": 165,
+  "corpse": 2983,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Hail Durin!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2787,
+      "probability": 0.55,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 30
+    },
+    {
+      "id": 2150,
+      "probability": 0.003
+    },
+    {
+      "id": 2457,
+      "probability": 0.04
+    },
+    {
+      "id": 2643,
+      "probability": 0.8
+    },
+    {
+      "id": 2483,
+      "probability": 0.2
+    },
+    {
+      "id": 2417,
+      "probability": 0.08
+    },
+    {
+      "id": 2387,
+      "probability": 0.012
+    },
+    {
+      "id": 2513,
+      "probability": 0.15
+    },
+    {
+      "id": 2208,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dwarf guard",
+    "race": "blood",
+    "armor": 15,
+    "defense": 57,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 650
+  }
+}

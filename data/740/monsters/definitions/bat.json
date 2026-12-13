@@ -1,0 +1,58 @@
+{
+  "creatureStatistics": {
+    "name": "Bat",
+    "health": 30,
+    "maxHealth": 30,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 11,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 100,
+    "outfit": {
+      "id": 122
+    }
+  },
+  "fluidType": 0,
+  "experience": 10,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 3,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Flap! Flap!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a bat",
+    "race": "blood",
+    "armor": 1,
+    "defense": 6,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 3
+    },
+    "summonCost": 250
+  }
+}

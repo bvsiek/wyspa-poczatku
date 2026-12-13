@@ -1,0 +1,84 @@
+{
+  "creatureStatistics": {
+    "name": "Fire elemental",
+    "health": 280,
+    "maxHealth": 280,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 92,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 18,
+    "speed": 95,
+    "outfit": {
+      "id": 49
+    }
+  },
+  "fluidType": 0,
+  "experience": 220,
+  "corpse": 1487,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a fire elemental",
+    "race": "fire",
+    "armor": 18,
+    "defense": 20,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "radius": 2,
+        "target": 1,
+        "min": -55,
+        "max": -155,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 2000,
+        "chance": 34,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "fire",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {
+      "firePercent": 100
+    },
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 690
+  }
+}

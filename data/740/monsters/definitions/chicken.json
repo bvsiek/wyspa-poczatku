@@ -1,0 +1,70 @@
+{
+  "creatureStatistics": {
+    "name": "Chicken",
+    "health": 15,
+    "maxHealth": 15,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 0,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 64,
+    "outfit": {
+      "id": 111
+    }
+  },
+  "fluidType": 0,
+  "experience": 0,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 0,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Gokgoooook",
+        "Cluck Cluck"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.04,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2695,
+      "probability": 0.02
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a chicken",
+    "race": "blood",
+    "armor": 1,
+    "defense": 2,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 220
+  }
+}

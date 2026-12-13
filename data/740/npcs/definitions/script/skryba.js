@@ -15,6 +15,11 @@ module.exports = function npc() {
 function baseTalkState(state, player, message) {
 
   switch(message) {
+    case "trade":
+    case "handel":
+    case "oferta":
+      this.respond("Prosze, oto moj towar.");
+      return this.tradeHandler.openTradeWindow(player);
 
   }
 

@@ -1,0 +1,60 @@
+{
+  "creatureStatistics": {
+    "name": "Wasp",
+    "health": 35,
+    "maxHealth": 35,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 20,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 4,
+    "speed": 160,
+    "outfit": {
+      "id": 44
+    }
+  },
+  "fluidType": 1,
+  "experience": 24,
+  "corpse": 2899,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Bsssssss"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a wasp",
+    "race": "venom",
+    "armor": 4,
+    "defense": 8,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 280
+  }
+}

@@ -5,7 +5,7 @@
     "maxHealth": 50,
     "mana": 0,
     "maxMana": 0,
-    "attack": 30,
+    "attack": 20,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 2,
@@ -14,9 +14,9 @@
       "id": 33
     }
   },
-  "fluidType": 0,
+  "fluidType": 2,
   "experience": 35,
-  "corpse": 2843,
+  "corpse": 3103,
   "behaviour": {
     "type": 2,
     "fleeHealth": 0,
@@ -36,27 +36,64 @@
     },
     {
       "id": 2473,
-      "probability": 0.08
+      "probability": 0.16
+    },
+    {
+      "id": 2376,
+      "probability": 0.04
+    },
+    {
+      "id": 2398,
+      "probability": 0.4
+    },
+    {
+      "id": 2388,
+      "probability": 0.5
+    },
+    {
+      "id": 2511,
+      "probability": 0.24
     },
     {
       "id": 2050,
       "probability": 0.5
-    },
-    {
-      "id": 2398,
-      "probability": 0.2
-    },
-    {
-      "id": 2388,
-      "probability": 0.25
-    },
-    {
-      "id": 2376,
-      "probability": 0.02
-    },
-    {
-      "id": 2511,
-      "probability": 0.12
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a skeleton",
+    "race": "undead",
+    "armor": 2,
+    "defense": 9,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 9,
+        "range": 1,
+        "min": -7,
+        "max": -13,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "lifedrain"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 5,
+      "runonhealth": 0
+    },
+    "summonCost": 300
+  }
 }

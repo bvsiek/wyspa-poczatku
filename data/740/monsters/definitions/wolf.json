@@ -5,7 +5,7 @@
     "maxHealth": 25,
     "mana": 0,
     "maxMana": 0,
-    "attack": 17,
+    "attack": 18,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 1,
@@ -16,7 +16,7 @@
   },
   "fluidType": 0,
   "experience": 18,
-  "corpse": 2826,
+  "corpse": 3086,
   "behaviour": {
     "type": 2,
     "fleeHealth": 8,
@@ -30,5 +30,29 @@
       "min": 1,
       "max": 2
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a wolf",
+    "race": "blood",
+    "armor": 1,
+    "defense": 4,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 8
+    },
+    "summonCost": 255
+  }
 }

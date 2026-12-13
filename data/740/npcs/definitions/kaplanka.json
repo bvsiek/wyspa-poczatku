@@ -32,7 +32,116 @@
       "job": "Jestem kaplanka tej swiatyni. Lecze rannych."
     },
     "trade": {
-      "items": []
+      "items": [
+        {
+          "name": "Spellbook",
+          "id": 2175,
+          "price": 150,
+          "sell": true
+        },
+        {
+          "name": "Magic Lightwand",
+          "id": 2163,
+          "price": 400,
+          "sell": true
+        },
+        {
+          "name": "Manafluid",
+          "id": 2006,
+          "price": 50,
+          "sell": true
+        },
+        {
+          "name": "Intense Healing",
+          "id": 2265,
+          "price": 95,
+          "sell": true
+        },
+        {
+          "name": "Ultimate Healing",
+          "id": 2273,
+          "price": 175,
+          "sell": true
+        },
+        {
+          "name": "Magic Wall",
+          "id": 2293,
+          "price": 350,
+          "sell": true
+        },
+        {
+          "name": "Destroy Field",
+          "id": 2261,
+          "price": 45,
+          "sell": true
+        },
+        {
+          "name": "Light Magic Missile",
+          "id": 2287,
+          "price": 40,
+          "sell": true
+        },
+        {
+          "name": "Heavy Magic Missile",
+          "id": 2311,
+          "price": 120,
+          "sell": true
+        },
+        {
+          "name": "Great Fireball",
+          "id": 2304,
+          "price": 180,
+          "sell": true
+        },
+        {
+          "name": "Explosion",
+          "id": 2313,
+          "price": 250,
+          "sell": true
+        },
+        {
+          "name": "Sudden Death",
+          "id": 2268,
+          "price": 350,
+          "sell": true
+        },
+        {
+          "name": "Death Arrow",
+          "id": 2263,
+          "price": 300,
+          "sell": true
+        },
+        {
+          "name": "Paralyze",
+          "id": 2278,
+          "price": 700,
+          "sell": true
+        },
+        {
+          "name": "Animate Dead",
+          "id": 2316,
+          "price": 375,
+          "sell": true
+        },
+        {
+          "name": "Convince Creature",
+          "id": 2290,
+          "price": 80,
+          "sell": true
+        },
+        {
+          "name": "Chameleon",
+          "id": 2291,
+          "price": 210,
+          "sell": true
+        },
+        {
+          "name": "Disintegrate",
+          "id": 2310,
+          "price": 80,
+          "sell": true
+        }
+      ]
     },
     "farewells": [
       "bye",

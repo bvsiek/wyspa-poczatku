@@ -5,7 +5,7 @@
     "maxHealth": 15,
     "mana": 0,
     "maxMana": 0,
-    "attack": 9,
+    "attack": 6,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 0,
@@ -14,7 +14,7 @@
       "id": 28
     }
   },
-  "fluidType": 0,
+  "fluidType": 1,
   "experience": 10,
   "corpse": 2817,
   "behaviour": {
@@ -30,5 +30,31 @@
       "chance": 0.75
     }
   },
-  "loot": []
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a snake",
+    "race": "venom",
+    "armor": 0,
+    "defense": 1,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 205
+  }
 }

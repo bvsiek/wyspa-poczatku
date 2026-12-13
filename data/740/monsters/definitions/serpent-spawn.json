@@ -1,0 +1,213 @@
+{
+  "creatureStatistics": {
+    "name": "Serpent spawn",
+    "health": 3000,
+    "maxHealth": 3000,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 286,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 28,
+    "speed": 117,
+    "outfit": {
+      "id": 220
+    }
+  },
+  "fluidType": 0,
+  "experience": 2000,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 275,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Ssssolus for the one",
+        "HISSSS",
+        "Tsssse one will risssse again",
+        "I bring you deathhhh, mortalssss"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2796,
+      "probability": 0.36
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 50
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2146,
+      "probability": 0.12
+    },
+    {
+      "id": 2177,
+      "probability": 0.016
+    },
+    {
+      "id": 1967,
+      "probability": 0.01
+    },
+    {
+      "id": 2547,
+      "probability": 0.12
+    },
+    {
+      "id": 2033,
+      "probability": 0.06
+    },
+    {
+      "id": 1976,
+      "probability": 0.18
+    },
+    {
+      "id": 2498,
+      "probability": 0.003
+    },
+    {
+      "id": 2479,
+      "probability": 0.012
+    },
+    {
+      "id": 2492,
+      "probability": 0.003
+    },
+    {
+      "id": 2167,
+      "probability": 0.06
+    },
+    {
+      "id": 2168,
+      "probability": 0.06
+    },
+    {
+      "id": 2182,
+      "probability": 0.02
+    },
+    {
+      "id": 2392,
+      "probability": 0.006
+    },
+    {
+      "id": 2528,
+      "probability": 0.008
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a serpent spawn",
+    "race": "blood",
+    "armor": 28,
+    "defense": 40,
+    "spells": [
+      {
+        "name": "poison",
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "min": -100,
+        "max": -300,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "greenspark"
+        }
+      },
+      {
+        "name": "outfit",
+        "interval": 2000,
+        "chance": 9,
+        "range": 7,
+        "item": 3976,
+        "duration": 4000,
+        "attributes": {
+          "areaEffect": "blueshimmer"
+        }
+      },
+      {
+        "name": "paralyze_serpentspawn",
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 15,
+        "length": 8,
+        "spread": 0,
+        "min": -150,
+        "max": -400,
+        "attributes": {
+          "areaEffect": "rednote"
+        }
+      },
+      {
+        "name": "poison",
+        "interval": 2000,
+        "chance": 17,
+        "length": 8,
+        "spread": 3,
+        "min": -50,
+        "max": -500,
+        "attributes": {
+          "areaEffect": "poison"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 17,
+        "min": 300,
+        "max": 400
+      },
+      {
+        "name": "haste_serpentspawn",
+        "interval": 2000,
+        "chance": 9
+      }
+    ],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 275
+    },
+    "summonCost": 0
+  }
+}

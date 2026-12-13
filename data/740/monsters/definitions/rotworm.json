@@ -5,7 +5,7 @@
     "maxHealth": 65,
     "mana": 0,
     "maxMana": 0,
-    "attack": 40,
+    "attack": 33,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 8,
@@ -16,7 +16,7 @@
   },
   "fluidType": 0,
   "experience": 40,
-  "corpse": 2824,
+  "corpse": 3084,
   "behaviour": {
     "type": 2,
     "fleeHealth": 0,
@@ -26,11 +26,17 @@
   "loot": [
     {
       "id": 2671,
-      "probability": 0.2
+      "probability": 0.4
     },
     {
       "id": 2666,
-      "probability": 0.2
+      "probability": 0.4
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 12
     },
     {
       "id": 2148,
@@ -39,30 +45,48 @@
       "max": 8
     },
     {
-      "id": 2148,
-      "probability": 0.3,
-      "min": 1,
-      "max": 12
-    },
-    {
       "id": 2480,
-      "probability": 0.015
-    },
-    {
-      "id": 2376,
       "probability": 0.03
     },
     {
+      "id": 2376,
+      "probability": 0.06
+    },
+    {
       "id": 2398,
-      "probability": 0.045
+      "probability": 0.09
     },
     {
       "id": 2412,
-      "probability": 0.003
+      "probability": 0.006
     },
     {
       "id": 2530,
-      "probability": 0.01
+      "probability": 0.02
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a rotworm",
+    "race": "blood",
+    "armor": 8,
+    "defense": 11,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 1,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 305
+  }
 }

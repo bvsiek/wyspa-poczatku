@@ -1,0 +1,63 @@
+{
+  "creatureStatistics": {
+    "name": "Parrot",
+    "health": 25,
+    "maxHealth": 25,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 7,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 2,
+    "speed": 160,
+    "outfit": {
+      "id": 217
+    }
+  },
+  "fluidType": 0,
+  "experience": 0,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 0,
+    "fleeHealth": 25,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "BR? PL? SWE?",
+        "Screeeeeeech!",
+        "Neeeewbiiieee!",
+        "You advanshed, you advanshed!",
+        "Hope you die and loooosh it!",
+        "Hunterrr ish PK!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a parrot",
+    "race": "blood",
+    "armor": 2,
+    "defense": 6,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 25
+    },
+    "summonCost": 250
+  }
+}

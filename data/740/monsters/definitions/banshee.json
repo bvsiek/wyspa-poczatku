@@ -1,0 +1,186 @@
+{
+  "creatureStatistics": {
+    "name": "Banshee",
+    "health": 1000,
+    "maxHealth": 1000,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 83,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 25,
+    "speed": 110,
+    "outfit": {
+      "id": 78
+    }
+  },
+  "fluidType": 2,
+  "experience": 900,
+  "corpse": 2998,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 500,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Are you ready to rock?",
+        "That's what I call easy listening!",
+        "Let the music play!",
+        "I will mourn your death!",
+        "IIIIEEEeeeeeehhhHHHHH!",
+        "Dance for me your dance of death!",
+        "Feel my gentle kiss of death."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 80
+    },
+    {
+      "id": 2144,
+      "probability": 0.04
+    },
+    {
+      "id": 2143,
+      "probability": 0.02
+    },
+    {
+      "id": 2237,
+      "probability": 0.398
+    },
+    {
+      "id": 2657,
+      "probability": 0.6
+    },
+    {
+      "id": 2134,
+      "probability": 0.03
+    },
+    {
+      "id": 2560,
+      "probability": 0.14
+    },
+    {
+      "id": 2372,
+      "probability": 0.02
+    },
+    {
+      "id": 2121,
+      "probability": 0.01
+    },
+    {
+      "id": 2124,
+      "probability": 0.003
+    },
+    {
+      "id": 2177,
+      "probability": 0.003
+    },
+    {
+      "id": 2655,
+      "probability": 0.003
+    },
+    {
+      "id": 2656,
+      "probability": 0.012
+    },
+    {
+      "id": 2214,
+      "probability": 0.016
+    },
+    {
+      "id": 2170,
+      "probability": 0.18
+    },
+    {
+      "id": 2197,
+      "probability": 0.016
+    },
+    {
+      "id": 2175,
+      "probability": 0.01
+    },
+    {
+      "id": 2411,
+      "probability": 0.03
+    },
+    {
+      "id": 2047,
+      "probability": 0.7
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a banshee",
+    "race": "undead",
+    "armor": 25,
+    "defense": 65,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 4,
+        "range": 1,
+        "min": -50,
+        "max": -350,
+        "attributes": {}
+      },
+      {
+        "name": "paralyze_banshee",
+        "interval": 2000,
+        "chance": 10,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 34,
+        "radius": 4,
+        "target": 0,
+        "min": -120,
+        "max": -200,
+        "attributes": {
+          "areaEffect": "rednote"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 25,
+        "min": 113,
+        "max": 187
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 500
+    },
+    "summonCost": 0
+  }
+}

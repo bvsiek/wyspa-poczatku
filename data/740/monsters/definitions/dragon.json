@@ -1,0 +1,184 @@
+{
+  "creatureStatistics": {
+    "name": "Dragon",
+    "health": 1000,
+    "maxHealth": 1000,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 137,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 25,
+    "speed": 85,
+    "outfit": {
+      "id": 34
+    }
+  },
+  "fluidType": 0,
+  "experience": 700,
+  "corpse": 3104,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 300,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "GROOAAARRR",
+        "FCHHHHH"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2672,
+      "probability": 0.45,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 60
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 45
+    },
+    {
+      "id": 2145,
+      "probability": 0.008
+    },
+    {
+      "id": 2546,
+      "probability": 0.16,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "id": 2177,
+      "probability": 0.003
+    },
+    {
+      "id": 2457,
+      "probability": 0.06
+    },
+    {
+      "id": 2647,
+      "probability": 0.04
+    },
+    {
+      "id": 2455,
+      "probability": 0.2
+    },
+    {
+      "id": 2397,
+      "probability": 0.08
+    },
+    {
+      "id": 2413,
+      "probability": 0.04
+    },
+    {
+      "id": 2187,
+      "probability": 0.02
+    },
+    {
+      "id": 2387,
+      "probability": 0.01
+    },
+    {
+      "id": 2434,
+      "probability": 0.01
+    },
+    {
+      "id": 2409,
+      "probability": 0.01
+    },
+    {
+      "id": 2406,
+      "probability": 0.5
+    },
+    {
+      "id": 2398,
+      "probability": 0.4
+    },
+    {
+      "id": 2509,
+      "probability": 0.16
+    },
+    {
+      "id": 2516,
+      "probability": 0.006
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dragon",
+    "race": "blood",
+    "armor": 25,
+    "defense": 55,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "radius": 4,
+        "target": 1,
+        "min": -55,
+        "max": -105,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 12,
+        "length": 8,
+        "spread": 3,
+        "min": -100,
+        "max": -160,
+        "attributes": {
+          "areaEffect": "firearea"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 13,
+        "min": 34,
+        "max": 56
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 300
+    },
+    "summonCost": 0
+  }
+}

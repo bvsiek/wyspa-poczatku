@@ -1,0 +1,180 @@
+{
+  "creatureStatistics": {
+    "name": "Ancient scarab",
+    "health": 1000,
+    "maxHealth": 1000,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 225,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 36,
+    "speed": 109,
+    "outfit": {
+      "id": 79
+    }
+  },
+  "fluidType": 1,
+  "experience": 720,
+  "corpse": 3004,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.888,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.757,
+      "min": 1,
+      "max": 66
+    },
+    {
+      "id": 2148,
+      "probability": 0.999,
+      "min": 1,
+      "max": 22
+    },
+    {
+      "id": 2150,
+      "probability": 0.024,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "id": 2149,
+      "probability": 0.012,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2159,
+      "probability": 0.1,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2159,
+      "probability": 0.02
+    },
+    {
+      "id": 2135,
+      "probability": 0.01
+    },
+    {
+      "id": 2142,
+      "probability": 0.02
+    },
+    {
+      "id": 2463,
+      "probability": 0.2
+    },
+    {
+      "id": 2440,
+      "probability": 0.006
+    },
+    {
+      "id": 2540,
+      "probability": 0.01
+    },
+    {
+      "id": 2162,
+      "probability": 0.218
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an ancient scarab",
+    "race": "venom",
+    "armor": 36,
+    "defense": 33,
+    "spells": [
+      {
+        "name": "poison",
+        "interval": 2000,
+        "chance": 12,
+        "range": 7,
+        "min": -15,
+        "max": -135,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "poison"
+        }
+      },
+      {
+        "name": "paralyze_ancientscarab",
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 17,
+        "radius": 5,
+        "target": 0,
+        "min": -440,
+        "max": -520,
+        "attributes": {
+          "areaEffect": "poison"
+        }
+      },
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 17,
+        "radius": 5,
+        "target": 0,
+        "min": -440,
+        "max": -520,
+        "attributes": {
+          "areaEffect": "poison"
+        }
+      },
+      {
+        "name": "paralyze_ancientscarab2",
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "haste_ancientscarab",
+        "interval": 2000,
+        "chance": 8
+      }
+    ],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {
+      "earthPercent": 100
+    },
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

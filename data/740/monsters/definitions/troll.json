@@ -5,7 +5,7 @@
     "maxHealth": 50,
     "mana": 0,
     "maxMana": 0,
-    "attack": 15,
+    "attack": 13,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 6,
@@ -37,7 +37,7 @@
   "loot": [
     {
       "id": 2666,
-      "probability": 0.15
+      "probability": 0.3
     },
     {
       "id": 2148,
@@ -47,35 +47,59 @@
     },
     {
       "id": 2120,
-      "probability": 0.08
-    },
-    {
-      "id": 2461,
-      "probability": 0.1
+      "probability": 0.16
     },
     {
       "id": 2643,
-      "probability": 0.1
+      "probability": 0.2
     },
     {
-      "id": 2389,
+      "id": 2461,
       "probability": 0.2
+    },
+    {
+      "id": 2170,
+      "probability": 0.003
+    },
+    {
+      "id": 2448,
+      "probability": 0.1
     },
     {
       "id": 2380,
       "probability": 0.36
     },
     {
-      "id": 2448,
-      "probability": 0.05
+      "id": 2389,
+      "probability": 0.4
     },
     {
       "id": 2512,
-      "probability": 0.15
-    },
-    {
-      "id": 2170,
-      "probability": 0.001
+      "probability": 0.3
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a troll",
+    "race": "blood",
+    "armor": 6,
+    "defense": 8,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 290
+  }
 }

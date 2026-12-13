@@ -1,0 +1,200 @@
+{
+  "creatureStatistics": {
+    "name": "Marid",
+    "health": 550,
+    "maxHealth": 550,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 114,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 24,
+    "speed": 117,
+    "outfit": {
+      "id": 104
+    }
+  },
+  "fluidType": 0,
+  "experience": 300,
+  "corpse": 3040,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Simsalabim",
+        "Feel the power of my magic, tiny mortal!",
+        "Be careful what you wish for.",
+        "Wishes can come true."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2677,
+      "probability": 0.5,
+      "min": 1,
+      "max": 25
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 50
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 80
+    },
+    {
+      "id": 2146,
+      "probability": 0.14,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2359,
+      "probability": 0.4
+    },
+    {
+      "id": 1872,
+      "probability": 0.05
+    },
+    {
+      "id": 2158,
+      "probability": 0.003
+    },
+    {
+      "id": 2070,
+      "probability": 0.006
+    },
+    {
+      "id": 2663,
+      "probability": 0.003
+    },
+    {
+      "id": 2442,
+      "probability": 0.4
+    },
+    {
+      "id": 2183,
+      "probability": 0.01
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a marid",
+    "race": "blood",
+    "armor": 24,
+    "defense": 35,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 50,
+        "range": 7,
+        "min": -40,
+        "max": -110,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "energy",
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "min": -65,
+        "max": -115,
+        "attributes": {
+          "shootEffect": "energy"
+        }
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 20,
+        "range": 7,
+        "min": -60,
+        "max": -120,
+        "attributes": {
+          "shootEffect": "death"
+        }
+      },
+      {
+        "name": "paralyze_marid",
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "drunk",
+        "interval": 2000,
+        "chance": 20,
+        "range": 7,
+        "duration": 60000,
+        "attributes": {
+          "shootEffect": "energy",
+          "areaEffect": "teleport"
+        }
+      },
+      {
+        "name": "outfit",
+        "interval": 2000,
+        "chance": 17,
+        "range": 7,
+        "monster": "rabbit",
+        "duration": 20000,
+        "attributes": {
+          "areaEffect": "blueshimmer"
+        }
+      },
+      {
+        "name": "djinn electrify area",
+        "interval": 2000,
+        "chance": 17,
+        "min": -60,
+        "max": -100,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 15,
+        "min": 50,
+        "max": 80
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

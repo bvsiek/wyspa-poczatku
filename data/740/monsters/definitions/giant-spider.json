@@ -1,0 +1,121 @@
+{
+  "creatureStatistics": {
+    "name": "Giant spider",
+    "health": 1300,
+    "maxHealth": 1300,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 293,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 30,
+    "speed": 120,
+    "outfit": {
+      "id": 38
+    }
+  },
+  "fluidType": 1,
+  "experience": 900,
+  "corpse": 2857,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.999,
+      "min": 1,
+      "max": 11
+    },
+    {
+      "id": 2148,
+      "probability": 0.666,
+      "min": 1,
+      "max": 33
+    },
+    {
+      "id": 2148,
+      "probability": 0.666,
+      "min": 1,
+      "max": 55
+    },
+    {
+      "id": 2476,
+      "probability": 0.006
+    },
+    {
+      "id": 2477,
+      "probability": 0.006
+    },
+    {
+      "id": 2457,
+      "probability": 0.1
+    },
+    {
+      "id": 2478,
+      "probability": 0.16
+    },
+    {
+      "id": 2463,
+      "probability": 0.2
+    },
+    {
+      "id": 2171,
+      "probability": 0.003
+    },
+    {
+      "id": 2169,
+      "probability": 0.014
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a giant spider",
+    "race": "venom",
+    "armor": 30,
+    "defense": 200,
+    "spells": [
+      {
+        "name": "poisonfield",
+        "interval": 2000,
+        "chance": 17,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "poison"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "haste_giantspider",
+        "interval": 2000,
+        "chance": 6
+      }
+    ],
+    "immunities": [
+      "poison",
+      "fire",
+      "lifedrain",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

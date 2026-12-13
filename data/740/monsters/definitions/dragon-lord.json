@@ -1,0 +1,184 @@
+{
+  "creatureStatistics": {
+    "name": "Dragon lord",
+    "health": 1900,
+    "maxHealth": 1900,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 207,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 32,
+    "speed": 100,
+    "outfit": {
+      "id": 39
+    }
+  },
+  "fluidType": 0,
+  "experience": 2100,
+  "corpse": 2881,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 300,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "ZCHHHHH",
+        "YOU WILL BURN!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2672,
+      "probability": 0.6,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 2796,
+      "probability": 0.24
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 50
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2547,
+      "probability": 0.12
+    },
+    {
+      "id": 2146,
+      "probability": 0.1
+    },
+    {
+      "id": 2033,
+      "probability": 0.06
+    },
+    {
+      "id": 1976,
+      "probability": 0.18
+    },
+    {
+      "id": 2177,
+      "probability": 0.012
+    },
+    {
+      "id": 2498,
+      "probability": 0.003
+    },
+    {
+      "id": 2492,
+      "probability": 0.003
+    },
+    {
+      "id": 2479,
+      "probability": 0.008
+    },
+    {
+      "id": 2167,
+      "probability": 0.1
+    },
+    {
+      "id": 2392,
+      "probability": 0.006
+    },
+    {
+      "id": 2528,
+      "probability": 0.006
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dragon lord",
+    "race": "blood",
+    "armor": 32,
+    "defense": 75,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 17,
+        "range": 7,
+        "radius": 4,
+        "target": 1,
+        "min": -120,
+        "max": -180,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "radius": 4,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 17,
+        "length": 8,
+        "spread": 3,
+        "min": -150,
+        "max": -250,
+        "attributes": {
+          "areaEffect": "firearea"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 25,
+        "min": 57,
+        "max": 93
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 300
+    },
+    "summonCost": 0
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "creatureStatistics": {
+    "name": "Scorpion",
+    "health": 45,
+    "maxHealth": 45,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 48,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 14,
+    "speed": 75,
+    "outfit": {
+      "id": 43
+    }
+  },
+  "fluidType": 1,
+  "experience": 45,
+  "corpse": 2897,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 5,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a scorpion",
+    "race": "venom",
+    "armor": 14,
+    "defense": 5,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 5
+    },
+    "summonCost": 310
+  }
+}

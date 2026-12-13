@@ -1,0 +1,144 @@
+{
+  "creatureStatistics": {
+    "name": "Bonebeast",
+    "health": 515,
+    "maxHealth": 515,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 200,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 40,
+    "speed": 109,
+    "outfit": {
+      "id": 101
+    }
+  },
+  "fluidType": 2,
+  "experience": 580,
+  "corpse": 3031,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Cccchhhhhhhhh!",
+        "Knooorrrrr!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 90
+    },
+    {
+      "id": 2796,
+      "probability": 0.03
+    },
+    {
+      "id": 2229,
+      "probability": 0.4
+    },
+    {
+      "id": 2230,
+      "probability": 0.5
+    },
+    {
+      "id": 2231,
+      "probability": 0.2
+    },
+    {
+      "id": 2463,
+      "probability": 0.16
+    },
+    {
+      "id": 2449,
+      "probability": 0.1
+    },
+    {
+      "id": 2541,
+      "probability": 0.04
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a bonebeast",
+    "race": "undead",
+    "armor": 40,
+    "defense": 45,
+    "spells": [
+      {
+        "name": "poison",
+        "interval": 2000,
+        "chance": 10,
+        "range": 7,
+        "min": -25,
+        "max": -65,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "poison"
+        }
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 15,
+        "radius": 3,
+        "target": 0,
+        "min": -30,
+        "max": -50,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      },
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 13,
+        "radius": 3,
+        "target": 0,
+        "min": -60,
+        "max": -80,
+        "attributes": {
+          "areaEffect": "poison"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 12,
+        "min": 30,
+        "max": 60
+      }
+    ],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

@@ -1,11 +1,11 @@
 {
   "creatureStatistics": {
-    "name": "Poison Spider",
+    "name": "Poison spider",
     "health": 26,
     "maxHealth": 26,
     "mana": 0,
     "maxMana": 0,
-    "attack": 22,
+    "attack": 21,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 2,
@@ -26,9 +26,35 @@
   "loot": [
     {
       "id": 2148,
-      "probability": 0.25,
+      "probability": 0.5,
       "min": 1,
       "max": 4
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a poison spider",
+    "race": "venom",
+    "armor": 2,
+    "defense": 6,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 6
+    },
+    "summonCost": 270
+  }
 }

@@ -1,0 +1,91 @@
+{
+  "creatureStatistics": {
+    "name": "Lizard templar",
+    "health": 410,
+    "maxHealth": 410,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 81,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 26,
+    "speed": 87,
+    "outfit": {
+      "id": 113
+    }
+  },
+  "fluidType": 0,
+  "experience": 145,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Hissss!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 20
+    },
+    {
+      "id": 2149,
+      "probability": 0.006
+    },
+    {
+      "id": 2463,
+      "probability": 0.02
+    },
+    {
+      "id": 2457,
+      "probability": 0.04
+    },
+    {
+      "id": 2406,
+      "probability": 0.2
+    },
+    {
+      "id": 2376,
+      "probability": 0.1
+    },
+    {
+      "id": 2394,
+      "probability": 0.014
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a lizard templar",
+    "race": "blood",
+    "armor": 26,
+    "defense": 20,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

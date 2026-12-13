@@ -1,0 +1,122 @@
+{
+  "creatureStatistics": {
+    "name": "Crypt shambler",
+    "health": 330,
+    "maxHealth": 330,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 137,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 30,
+    "speed": 70,
+    "outfit": {
+      "id": 100
+    }
+  },
+  "fluidType": 2,
+  "experience": 195,
+  "corpse": 3028,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Uhhhhhhh!",
+        "Aaaaahhhh!",
+        "Hoooohhh!",
+        "Chhhhhhh!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 25
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 30
+    },
+    {
+      "id": 2145,
+      "probability": 0.01
+    },
+    {
+      "id": 2399,
+      "probability": 0.02,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2227,
+      "probability": 0.4
+    },
+    {
+      "id": 2230,
+      "probability": 0.5
+    },
+    {
+      "id": 2459,
+      "probability": 0.04
+    },
+    {
+      "id": 2377,
+      "probability": 0.04
+    },
+    {
+      "id": 2450,
+      "probability": 0.02
+    },
+    {
+      "id": 2541,
+      "probability": 0.02
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a crypt shambler",
+    "race": "undead",
+    "armor": 30,
+    "defense": 25,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 13,
+        "range": 1,
+        "min": -25,
+        "max": -55,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 580
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "creatureStatistics": {
+    "name": "Spit nettle",
+    "health": 150,
+    "maxHealth": 150,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 12,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 12,
+    "speed": 10,
+    "outfit": {
+      "id": 221
+    }
+  },
+  "fluidType": 1,
+  "experience": 20,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 150,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.2,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 2747,
+      "probability": 0.02
+    },
+    {
+      "id": 2802,
+      "probability": 0.02
+    },
+    {
+      "id": 2802,
+      "probability": 0.1
+    },
+    {
+      "id": 2804,
+      "probability": 0.2
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a spit nettle",
+    "race": "venom",
+    "armor": 12,
+    "defense": 33,
+    "spells": [
+      {
+        "name": "poison",
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "target": 1,
+        "min": -17,
+        "max": -37,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "greenbubble"
+        }
+      },
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "target": 1,
+        "min": -22,
+        "max": -38,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "greenbubble"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 13,
+        "min": 8,
+        "max": 16
+      }
+    ],
+    "immunities": [
+      "poison",
+      "energy",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 150
+    },
+    "summonCost": 0
+  }
+}

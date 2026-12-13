@@ -1,0 +1,237 @@
+{
+  "creatureStatistics": {
+    "name": "Warlock",
+    "health": 3200,
+    "maxHealth": 3200,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 120,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 32,
+    "speed": 115,
+    "outfit": {
+      "id": 164
+    }
+  },
+  "fluidType": 0,
+  "experience": 4000,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 1000,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Learn the secret of our magic! YOUR death!",
+        "Even a rat is a better mage than you.",
+        "We don't like intruders!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2679,
+      "probability": 0.4,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "id": 2792,
+      "probability": 0.06
+    },
+    {
+      "id": 2689,
+      "probability": 0.22
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 80
+    },
+    {
+      "id": 2151,
+      "probability": 0.022
+    },
+    {
+      "id": 2146,
+      "probability": 0.028
+    },
+    {
+      "id": 2123,
+      "probability": 0.003
+    },
+    {
+      "id": 2124,
+      "probability": 0.02
+    },
+    {
+      "id": 2178,
+      "probability": 0.05
+    },
+    {
+      "id": 2600,
+      "probability": 0.26
+    },
+    {
+      "id": 1986,
+      "probability": 0.008
+    },
+    {
+      "id": 2656,
+      "probability": 0.04
+    },
+    {
+      "id": 2466,
+      "probability": 0.006
+    },
+    {
+      "id": 2167,
+      "probability": 0.06
+    },
+    {
+      "id": 2197,
+      "probability": 0.01
+    },
+    {
+      "id": 2436,
+      "probability": 0.14
+    },
+    {
+      "id": 2411,
+      "probability": 0.2
+    },
+    {
+      "id": 2185,
+      "probability": 0.04
+    },
+    {
+      "id": 2047,
+      "probability": 0.3
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a warlock",
+    "race": "blood",
+    "armor": 32,
+    "defense": 50,
+    "spells": [
+      {
+        "name": "physical",
+        "interval": 1000,
+        "chance": 50,
+        "range": 7,
+        "min": -45,
+        "max": -105,
+        "attributes": {
+          "shootEffect": "energy"
+        }
+      },
+      {
+        "name": "manadrain",
+        "interval": 1000,
+        "chance": 17,
+        "range": 7,
+        "min": -35,
+        "max": -75,
+        "attributes": {}
+      },
+      {
+        "name": "paralyze_warlock",
+        "interval": 1000,
+        "chance": 12,
+        "range": 7,
+        "attributes": {}
+      },
+      {
+        "name": "fire",
+        "interval": 1000,
+        "chance": 34,
+        "range": 7,
+        "radius": 3,
+        "target": 1,
+        "min": -90,
+        "max": -170,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 1000,
+        "chance": 20,
+        "range": 7,
+        "radius": 2,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 1000,
+        "chance": 15,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "energy",
+        "interval": 1000,
+        "chance": 13,
+        "length": 8,
+        "spread": 0,
+        "min": -145,
+        "max": -205,
+        "attributes": {
+          "areaEffect": "energy"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 1000,
+        "chance": 25,
+        "min": 60,
+        "max": 100
+      },
+      {
+        "name": "invisible",
+        "interval": 1000,
+        "chance": 10,
+        "duration": 20000
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 1000
+    },
+    "summonCost": 0
+  }
+}

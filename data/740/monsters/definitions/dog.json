@@ -1,0 +1,58 @@
+{
+  "creatureStatistics": {
+    "name": "Dog",
+    "health": 20,
+    "maxHealth": 20,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 0,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 62,
+    "outfit": {
+      "id": 32
+    }
+  },
+  "fluidType": 0,
+  "experience": 0,
+  "corpse": 3099,
+  "behaviour": {
+    "type": 0,
+    "fleeHealth": 8,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Wuff wuff"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a dog",
+    "race": "blood",
+    "armor": 1,
+    "defense": 2,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 0,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 8
+    },
+    "summonCost": 220
+  }
+}

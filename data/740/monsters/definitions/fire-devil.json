@@ -1,0 +1,127 @@
+{
+  "creatureStatistics": {
+    "name": "Fire devil",
+    "health": 200,
+    "maxHealth": 200,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 44,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 13,
+    "speed": 90,
+    "outfit": {
+      "id": 40
+    }
+  },
+  "fluidType": 0,
+  "experience": 110,
+  "corpse": 2886,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Hot, eh?",
+        "Hell, oh hell!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2150,
+      "probability": 0.006
+    },
+    {
+      "id": 2568,
+      "probability": 0.18
+    },
+    {
+      "id": 2548,
+      "probability": 0.5
+    },
+    {
+      "id": 2260,
+      "probability": 0.22
+    },
+    {
+      "id": 2185,
+      "probability": 0.01
+    },
+    {
+      "id": 2387,
+      "probability": 0.03
+    },
+    {
+      "id": 2419,
+      "probability": 0.12
+    },
+    {
+      "id": 2515,
+      "probability": 0.003
+    },
+    {
+      "id": 2050,
+      "probability": 0.01
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a fire devil",
+    "race": "blood",
+    "armor": 13,
+    "defense": 15,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 1000,
+        "chance": 12,
+        "range": 7,
+        "radius": 4,
+        "target": 1,
+        "min": -60,
+        "max": -90,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "fire",
+        "interval": 1000,
+        "chance": 25,
+        "range": 7,
+        "radius": 2,
+        "target": 1,
+        "min": -20,
+        "max": -50,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "fire"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 530
+  }
+}

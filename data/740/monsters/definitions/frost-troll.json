@@ -1,0 +1,94 @@
+{
+  "creatureStatistics": {
+    "name": "Frost troll",
+    "health": 55,
+    "maxHealth": 55,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 16,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 7,
+    "speed": 70,
+    "outfit": {
+      "id": 53
+    }
+  },
+  "fluidType": 0,
+  "experience": 23,
+  "corpse": 2928,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 10,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Brrrr",
+        "Broar!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2667,
+      "probability": 0.36
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2651,
+      "probability": 0.24
+    },
+    {
+      "id": 2245,
+      "probability": 0.16
+    },
+    {
+      "id": 2382,
+      "probability": 0.18
+    },
+    {
+      "id": 2384,
+      "probability": 0.3
+    },
+    {
+      "id": 2512,
+      "probability": 0.3
+    },
+    {
+      "id": 2389,
+      "probability": 0.4
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a frost troll",
+    "race": "blood",
+    "armor": 7,
+    "defense": 9,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 10
+    },
+    "summonCost": 300
+  }
+}

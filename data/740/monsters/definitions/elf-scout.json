@@ -1,0 +1,124 @@
+{
+  "creatureStatistics": {
+    "name": "Elf scout",
+    "health": 160,
+    "maxHealth": 160,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 32,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 7,
+    "speed": 110,
+    "outfit": {
+      "id": 64
+    }
+  },
+  "fluidType": 0,
+  "experience": 75,
+  "corpse": 2981,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Tha'shi Ab'Dendriel!",
+        "Feel the sting of my arrows!",
+        "Thy blood will quench the soil's thirst!",
+        "Evicor guide my arrow.",
+        "Your existence will end here!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2681,
+      "probability": 0.36
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 5
+    },
+    {
+      "id": 2545,
+      "probability": 0.3,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2544,
+      "probability": 0.6,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2031,
+      "probability": 0.01
+    },
+    {
+      "id": 2642,
+      "probability": 0.2
+    },
+    {
+      "id": 2482,
+      "probability": 0.16
+    },
+    {
+      "id": 2484,
+      "probability": 0.24
+    },
+    {
+      "id": 2397,
+      "probability": 0.12
+    },
+    {
+      "id": 2456,
+      "probability": 0.08
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an elf scout",
+    "race": "blood",
+    "armor": 7,
+    "defense": 18,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 1000,
+        "chance": 25,
+        "range": 7,
+        "min": -30,
+        "max": -60,
+        "attributes": {
+          "shootEffect": "arrow"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 360
+  }
+}

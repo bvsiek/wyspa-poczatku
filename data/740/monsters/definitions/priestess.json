@@ -1,0 +1,159 @@
+{
+  "creatureStatistics": {
+    "name": "Priestess",
+    "health": 390,
+    "maxHealth": 390,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 35,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 30,
+    "speed": 85,
+    "outfit": {
+      "id": 58
+    }
+  },
+  "fluidType": 0,
+  "experience": 420,
+  "corpse": 3065,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Your energy is mine.",
+        "Now, your life has come to an end, hahahha!",
+        "Throw the soul on the altar!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2791,
+      "probability": 0.07
+    },
+    {
+      "id": 2674,
+      "probability": 0.15,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2151,
+      "probability": 0.014
+    },
+    {
+      "id": 2192,
+      "probability": 0.024
+    },
+    {
+      "id": 2070,
+      "probability": 0.028
+    },
+    {
+      "id": 2803,
+      "probability": 0.12
+    },
+    {
+      "id": 2760,
+      "probability": 0.24
+    },
+    {
+      "id": 2802,
+      "probability": 0.28
+    },
+    {
+      "id": 2032,
+      "probability": 0.4
+    },
+    {
+      "id": 2125,
+      "probability": 0.012
+    },
+    {
+      "id": 1962,
+      "probability": 0.14
+    },
+    {
+      "id": 2423,
+      "probability": 0.03
+    },
+    {
+      "id": 2379,
+      "probability": 0.46
+    },
+    {
+      "id": 2183,
+      "probability": 0.02
+    },
+    {
+      "id": 2529,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a priestess",
+    "race": "blood",
+    "armor": 30,
+    "defense": 50,
+    "spells": [
+      {
+        "name": "physical",
+        "interval": 1000,
+        "chance": 25,
+        "range": 7,
+        "min": -55,
+        "max": -95,
+        "attributes": {
+          "shootEffect": "death"
+        }
+      },
+      {
+        "name": "manadrain",
+        "interval": 1000,
+        "chance": 25,
+        "range": 7,
+        "min": -60,
+        "max": -120,
+        "attributes": {
+          "areaEffect": "redshimmer"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 1000,
+        "chance": 15,
+        "min": 34,
+        "max": 56
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

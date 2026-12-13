@@ -1,0 +1,102 @@
+{
+  "creatureStatistics": {
+    "name": "Minotaur guard",
+    "health": 185,
+    "maxHealth": 185,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 105,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 15,
+    "speed": 95,
+    "outfit": {
+      "id": 29
+    }
+  },
+  "fluidType": 0,
+  "experience": 160,
+  "corpse": 2876,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Kirll Karrrl!",
+        "Kaplar!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.2
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 20
+    },
+    {
+      "id": 2464,
+      "probability": 0.06
+    },
+    {
+      "id": 2465,
+      "probability": 0.08
+    },
+    {
+      "id": 2649,
+      "probability": 0.3
+    },
+    {
+      "id": 2648,
+      "probability": 0.02
+    },
+    {
+      "id": 2387,
+      "probability": 0.008
+    },
+    {
+      "id": 2388,
+      "probability": 0.2
+    },
+    {
+      "id": 2513,
+      "probability": 0.04
+    },
+    {
+      "id": 2580,
+      "probability": 0.1
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a minotaur guard",
+    "race": "blood",
+    "armor": 15,
+    "defense": 32,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 550
+  }
+}

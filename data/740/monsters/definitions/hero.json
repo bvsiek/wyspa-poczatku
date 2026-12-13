@@ -1,0 +1,175 @@
+{
+  "creatureStatistics": {
+    "name": "Hero",
+    "health": 1400,
+    "maxHealth": 1400,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 261,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 35,
+    "speed": 140,
+    "outfit": {
+      "id": 73
+    }
+  },
+  "fluidType": 0,
+  "experience": 1200,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Let's have a fight!",
+        "Welcome to my battleground.",
+        "Have you seen princess Lumelia?",
+        "I will sing a tune at your grave."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2681,
+      "probability": 0.4
+    },
+    {
+      "id": 2666,
+      "probability": 0.36,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2071,
+      "probability": 0.3
+    },
+    {
+      "id": 2744,
+      "probability": 0.4
+    },
+    {
+      "id": 1949,
+      "probability": 0.45
+    },
+    {
+      "id": 2544,
+      "probability": 0.54,
+      "min": 1,
+      "max": 13
+    },
+    {
+      "id": 2120,
+      "probability": 0.4
+    },
+    {
+      "id": 2121,
+      "probability": 0.1
+    },
+    {
+      "id": 2661,
+      "probability": 0.05
+    },
+    {
+      "id": 2652,
+      "probability": 0.16
+    },
+    {
+      "id": 2491,
+      "probability": 0.01
+    },
+    {
+      "id": 2487,
+      "probability": 0.012
+    },
+    {
+      "id": 2488,
+      "probability": 0.01
+    },
+    {
+      "id": 2164,
+      "probability": 0.01
+    },
+    {
+      "id": 2391,
+      "probability": 0.02
+    },
+    {
+      "id": 2377,
+      "probability": 0.03
+    },
+    {
+      "id": 2392,
+      "probability": 0.01
+    },
+    {
+      "id": 2519,
+      "probability": 0.008
+    },
+    {
+      "id": 2456,
+      "probability": 0.26
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a hero",
+    "race": "blood",
+    "armor": 35,
+    "defense": 150,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "min": -75,
+        "max": -125,
+        "attributes": {
+          "shootEffect": "arrow"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 10,
+        "min": 200,
+        "max": 250
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

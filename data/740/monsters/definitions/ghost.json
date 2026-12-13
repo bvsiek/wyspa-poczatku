@@ -1,0 +1,108 @@
+{
+  "creatureStatistics": {
+    "name": "Ghost",
+    "health": 150,
+    "maxHealth": 150,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 77,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 10,
+    "speed": 80,
+    "outfit": {
+      "id": 48
+    }
+  },
+  "fluidType": 2,
+  "experience": 120,
+  "corpse": 3108,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Huh!",
+        "Shhhhhh",
+        "Buuuuuh"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2654,
+      "probability": 0.18
+    },
+    {
+      "id": 2642,
+      "probability": 0.4
+    },
+    {
+      "id": 1962,
+      "probability": 0.03
+    },
+    {
+      "id": 2804,
+      "probability": 0.3
+    },
+    {
+      "id": 2165,
+      "probability": 0.003
+    },
+    {
+      "id": 2404,
+      "probability": 0.14
+    },
+    {
+      "id": 2394,
+      "probability": 0.22
+    },
+    {
+      "id": 2532,
+      "probability": 0.016
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a ghost",
+    "race": "undead",
+    "armor": 10,
+    "defense": 20,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 15,
+        "range": 1,
+        "min": -25,
+        "max": -45,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "physical",
+      "poison",
+      "lifedrain",
+      "paralyze"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "creatureStatistics": {
+    "name": "Blue djinn",
+    "health": 330,
+    "maxHealth": 330,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 90,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 20,
+    "speed": 110,
+    "outfit": {
+      "id": 80
+    }
+  },
+  "fluidType": 0,
+  "experience": 190,
+  "corpse": 3001,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Simsalabim",
+        "Feel the power of my magic, tiny mortal!",
+        "Be careful what you wish for.",
+        "Wishes can come true."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 50
+    },
+    {
+      "id": 2684,
+      "probability": 0.5
+    },
+    {
+      "id": 2146,
+      "probability": 0.05,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "id": 2745,
+      "probability": 0.01
+    },
+    {
+      "id": 2063,
+      "probability": 0.15
+    },
+    {
+      "id": 2663,
+      "probability": 0.003
+    },
+    {
+      "id": 1978,
+      "probability": 0.05
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a blue djinn",
+    "race": "blood",
+    "armor": 20,
+    "defense": 30,
+    "spells": [
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 50,
+        "range": 7,
+        "min": -45,
+        "max": -75,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "djinn electrify",
+        "interval": 2000,
+        "chance": 34,
+        "range": 7,
+        "min": -50,
+        "max": -90,
+        "attributes": {}
+      },
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 25,
+        "range": 7,
+        "min": -55,
+        "max": -105,
+        "attributes": {
+          "shootEffect": "death"
+        }
+      },
+      {
+        "name": "drunk",
+        "interval": 2000,
+        "chance": 20,
+        "range": 7,
+        "duration": 30000,
+        "attributes": {
+          "shootEffect": "energy",
+          "areaEffect": "teleport"
+        }
+      },
+      {
+        "name": "outfit",
+        "interval": 2000,
+        "chance": 17,
+        "range": 7,
+        "monster": "rabbit",
+        "duration": 20000,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

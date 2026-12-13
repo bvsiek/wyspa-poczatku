@@ -1,11 +1,11 @@
 {
   "creatureStatistics": {
-    "name": "Cave Rat",
+    "name": "Cave rat",
     "health": 30,
     "maxHealth": 30,
     "mana": 0,
     "maxMana": 0,
-    "attack": 10,
+    "attack": 12,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 1,
@@ -33,18 +33,42 @@
   },
   "loot": [
     {
-      "id": 2687,
-      "probability": 0.01
-    },
-    {
       "id": 2696,
-      "probability": 0.3
+      "probability": 0.6
     },
     {
       "id": 2148,
       "probability": 0.85,
       "min": 1,
       "max": 2
+    },
+    {
+      "id": 2687,
+      "probability": 0.02
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a cave rat",
+    "race": "blood",
+    "armor": 1,
+    "defense": 4,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 3
+    },
+    "summonCost": 250
+  }
 }

@@ -1,0 +1,235 @@
+{
+  "creatureStatistics": {
+    "name": "Demon",
+    "health": 8200,
+    "maxHealth": 8200,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 520,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 40,
+    "speed": 120,
+    "outfit": {
+      "id": 35
+    }
+  },
+  "fluidType": 0,
+  "experience": 6000,
+  "corpse": 2916,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "MUHAHAHAHA!",
+        "I SMELL FEEEEEAAAR!",
+        "CHAMEK ATH UTHUL ARAK!",
+        "Your resistance is futile!",
+        "Your soul will be mine!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2795,
+      "probability": 0.55,
+      "min": 1,
+      "max": 6
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 100
+    },
+    {
+      "id": 2149,
+      "probability": 0.22
+    },
+    {
+      "id": 2151,
+      "probability": 0.07
+    },
+    {
+      "id": 2179,
+      "probability": 0.022
+    },
+    {
+      "id": 1982,
+      "probability": 0.026
+    },
+    {
+      "id": 2180,
+      "probability": 0.008
+    },
+    {
+      "id": 2176,
+      "probability": 0.06
+    },
+    {
+      "id": 2462,
+      "probability": 0.024
+    },
+    {
+      "id": 2171,
+      "probability": 0.014
+    },
+    {
+      "id": 2470,
+      "probability": 0.008
+    },
+    {
+      "id": 2472,
+      "probability": 0.003
+    },
+    {
+      "id": 2165,
+      "probability": 0.028
+    },
+    {
+      "id": 2164,
+      "probability": 0.003
+    },
+    {
+      "id": 2214,
+      "probability": 0.01
+    },
+    {
+      "id": 2418,
+      "probability": 0.03
+    },
+    {
+      "id": 2396,
+      "probability": 0.012
+    },
+    {
+      "id": 2387,
+      "probability": 0.4
+    },
+    {
+      "id": 2393,
+      "probability": 0.04
+    },
+    {
+      "id": 2432,
+      "probability": 0.08
+    },
+    {
+      "id": 2514,
+      "probability": 0.01
+    },
+    {
+      "id": 2520,
+      "probability": 0.014
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a demon",
+    "race": "fire",
+    "armor": 40,
+    "defense": 265,
+    "spells": [
+      {
+        "name": "manadrain",
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "min": -40,
+        "max": -100,
+        "attributes": {}
+      },
+      {
+        "name": "fire",
+        "interval": 2000,
+        "chance": 34,
+        "range": 7,
+        "radius": 7,
+        "target": 1,
+        "min": -110,
+        "max": -200,
+        "attributes": {
+          "shootEffect": "fire",
+          "areaEffect": "firearea"
+        }
+      },
+      {
+        "name": "firefield",
+        "interval": 2000,
+        "chance": 15,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "attributes": {
+          "shootEffect": "fire"
+        }
+      },
+      {
+        "name": "energy",
+        "interval": 2000,
+        "chance": 10,
+        "length": 8,
+        "spread": 0,
+        "min": -300,
+        "max": -420,
+        "attributes": {
+          "areaEffect": "energy"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 15,
+        "min": 90,
+        "max": 150
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "energy",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

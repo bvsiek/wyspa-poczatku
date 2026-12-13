@@ -1,0 +1,99 @@
+{
+  "creatureStatistics": {
+    "name": "Tarantula",
+    "health": 225,
+    "maxHealth": 225,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 95,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 20,
+    "speed": 107,
+    "outfit": {
+      "id": 219
+    }
+  },
+  "fluidType": 1,
+  "experience": 120,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.6,
+      "min": 1,
+      "max": 30
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "id": 2457,
+      "probability": 0.01
+    },
+    {
+      "id": 2478,
+      "probability": 0.06
+    },
+    {
+      "id": 2169,
+      "probability": 0.003
+    },
+    {
+      "id": 2510,
+      "probability": 0.02
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a tarantula",
+    "race": "venom",
+    "armor": 20,
+    "defense": 20,
+    "spells": [
+      {
+        "name": "poisonfield",
+        "interval": 2000,
+        "chance": 20,
+        "range": 1,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "poff"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "haste_tarantula",
+        "interval": 2000,
+        "chance": 13
+      }
+    ],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 485
+  }
+}

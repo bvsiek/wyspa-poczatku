@@ -1,0 +1,124 @@
+{
+  "creatureStatistics": {
+    "name": "Goblin",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 13,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 6,
+    "speed": 60,
+    "outfit": {
+      "id": 61
+    }
+  },
+  "fluidType": 0,
+  "experience": 25,
+  "corpse": 2940,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Me have him!",
+        "Zig Zag! Gobo attack!",
+        "Help! Goblinkiller!",
+        "Bugga! Bugga!",
+        "Me green, me mean!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2667,
+      "probability": 0.26
+    },
+    {
+      "id": 2148,
+      "probability": 0.5,
+      "min": 1,
+      "max": 9
+    },
+    {
+      "id": 2559,
+      "probability": 0.2
+    },
+    {
+      "id": 2235,
+      "probability": 0.14
+    },
+    {
+      "id": 2230,
+      "probability": 0.24
+    },
+    {
+      "id": 1294,
+      "probability": 0.6,
+      "min": 1,
+      "max": 3
+    },
+    {
+      "id": 2461,
+      "probability": 0.2
+    },
+    {
+      "id": 2467,
+      "probability": 0.15
+    },
+    {
+      "id": 2379,
+      "probability": 0.36
+    },
+    {
+      "id": 2406,
+      "probability": 0.18
+    },
+    {
+      "id": 2449,
+      "probability": 0.1
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a goblin",
+    "race": "blood",
+    "armor": 6,
+    "defense": 8,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 2000,
+        "chance": 9,
+        "range": 7,
+        "min": -15,
+        "max": -25,
+        "attributes": {
+          "shootEffect": "smallstone"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 290
+  }
+}

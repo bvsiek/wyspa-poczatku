@@ -5,7 +5,7 @@
     "maxHealth": 70,
     "mana": 0,
     "maxMana": 0,
-    "attack": 35,
+    "attack": 21,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 4,
@@ -16,7 +16,7 @@
   },
   "fluidType": 0,
   "experience": 25,
-  "corpse": 2820,
+  "corpse": 3080,
   "behaviour": {
     "type": 2,
     "fleeHealth": 15,
@@ -35,7 +35,7 @@
   "loot": [
     {
       "id": 2666,
-      "probability": 0.2
+      "probability": 0.4
     },
     {
       "id": 2148,
@@ -45,23 +45,47 @@
     },
     {
       "id": 2482,
-      "probability": 0.09
+      "probability": 0.18
     },
     {
       "id": 2484,
-      "probability": 0.12
+      "probability": 0.24
     },
     {
       "id": 2386,
-      "probability": 0.08
+      "probability": 0.16
     },
     {
       "id": 2385,
-      "probability": 0.06
+      "probability": 0.12
     },
     {
       "id": 2526,
-      "probability": 0.1
+      "probability": 0.2
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "an orc",
+    "race": "blood",
+    "armor": 4,
+    "defense": 8,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 300
+  }
 }

@@ -1,0 +1,165 @@
+{
+ "Riona": [
+  {
+   "name": "backpack",
+   "id": 1988,
+   "price": 20
+  },
+  {
+   "name": "pick",
+   "id": 2553,
+   "price": 10
+  },
+  {
+   "name": "shovel",
+   "id": 2554,
+   "price": 20
+  },
+  {
+   "name": "rope",
+   "id": 2120,
+   "price": 50
+  }
+ ],
+ "Eryn": [
+  {
+   "name": "spellbook",
+   "id": 2175,
+   "price": 150
+  },
+  {
+   "name": "magic lightwand",
+   "id": 2163,
+   "price": 400
+  },
+  {
+   "name": "lifefluid",
+   "id": 2006,
+   "price": 45
+  },
+  {
+   "name": "manafluid",
+   "id": 2006,
+   "price": 50
+  },
+  {
+   "name": "intense healing",
+   "id": 2265,
+   "price": 95
+  },
+  {
+   "name": "ultimate healing",
+   "id": 2273,
+   "price": 175
+  },
+  {
+   "name": "magic wall",
+   "id": 2293,
+   "price": 350
+  },
+  {
+   "name": "destroy field",
+   "id": 2261,
+   "price": 45
+  },
+  {
+   "name": "light magic missile",
+   "id": 2287,
+   "price": 40
+  },
+  {
+   "name": "heavy magic missile",
+   "id": 2311,
+   "price": 120
+  },
+  {
+   "name": "great fireball",
+   "id": 2304,
+   "price": 180
+  },
+  {
+   "name": "explosion",
+   "id": 2313,
+   "price": 250
+  },
+  {
+   "name": "sudden death",
+   "id": 2268,
+   "price": 350
+  },
+  {
+   "name": "death arrow",
+   "id": 2263,
+   "price": 300
+  },
+  {
+   "name": "paralyze",
+   "id": 2278,
+   "price": 700
+  },
+  {
+   "name": "animate dead",
+   "id": 2316,
+   "price": 375
+  },
+  {
+   "name": "convince creature",
+   "id": 2290,
+   "price": 80
+  },
+  {
+   "name": "chameleon",
+   "id": 2291,
+   "price": 210
+  },
+  {
+   "name": "disintegrate",
+   "id": 2310,
+   "price": 80
+  }
+ ],
+ "Tyoric": [
+  {
+   "name": "crossbow",
+   "id": 2455,
+   "price": 360
+  },
+  {
+   "name": "bow",
+   "id": 2456,
+   "price": 200
+  },
+  {
+   "name": "spear",
+   "id": 2389,
+   "price": 20
+  },
+  {
+   "name": "poison arrow",
+   "id": 2545,
+   "price": 18
+  },
+  {
+   "name": "bolt",
+   "id": 2543,
+   "price": 3
+  },
+  {
+   "name": "arrow",
+   "id": 2544,
+   "price": 2
+  }
+ ],
+ "Deruno": [
+  {
+   "name": "parcel",
+   "id": 2595,
+   "price": 15
+  },
+  {
+   "name": "letter",
+   "id": 2597,
+   "price": 10
+  }
+ ]
+}

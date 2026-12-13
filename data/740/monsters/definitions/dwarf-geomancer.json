@@ -1,0 +1,153 @@
+{
+  "creatureStatistics": {
+    "name": "Dwarf geomancer",
+    "health": 380,
+    "maxHealth": 380,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 90,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 15,
+    "speed": 100,
+    "outfit": {
+      "id": 66
+    }
+  },
+  "fluidType": 0,
+  "experience": 245,
+  "corpse": 2987,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 150,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Hail Durin!",
+        "Earth is the strongest element.",
+        "Dust to dust."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2787,
+      "probability": 0.6,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2673,
+      "probability": 0.36,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 30
+    },
+    {
+      "id": 2146,
+      "probability": 0.003
+    },
+    {
+      "id": 1987,
+      "probability": 0.5
+    },
+    {
+      "id": 2260,
+      "probability": 0.2
+    },
+    {
+      "id": 2481,
+      "probability": 0.16
+    },
+    {
+      "id": 2649,
+      "probability": 0.4
+    },
+    {
+      "id": 2643,
+      "probability": 0.8
+    },
+    {
+      "id": 2423,
+      "probability": 0.02
+    },
+    {
+      "id": 2213,
+      "probability": 0.006
+    },
+    {
+      "id": 2175,
+      "probability": 0.008
+    },
+    {
+      "id": 2162,
+      "probability": 0.24
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dwarf geomancer",
+    "race": "blood",
+    "armor": 15,
+    "defense": 35,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 1000,
+        "chance": 34,
+        "range": 7,
+        "min": -55,
+        "max": -105,
+        "attributes": {
+          "shootEffect": "largerock"
+        }
+      },
+      {
+        "name": "manadrain",
+        "interval": 1000,
+        "chance": 25,
+        "range": 7,
+        "min": -50,
+        "max": -80,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 1000,
+        "chance": 50,
+        "min": 75,
+        "max": 125
+      }
+    ],
+    "immunities": [
+      "fire",
+      "poison",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 150
+    },
+    "summonCost": 0
+  }
+}

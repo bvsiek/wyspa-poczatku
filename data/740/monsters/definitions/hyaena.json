@@ -1,0 +1,66 @@
+{
+  "creatureStatistics": {
+    "name": "Hyaena",
+    "health": 60,
+    "maxHealth": 60,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 16,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 98,
+    "outfit": {
+      "id": 94
+    }
+  },
+  "fluidType": 0,
+  "experience": 20,
+  "corpse": 3019,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 30,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grrrrrr",
+        "Hou hou hou!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.5,
+      "min": 1,
+      "max": 2
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a hyaena",
+    "race": "blood",
+    "armor": 1,
+    "defense": 5,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 30
+    },
+    "summonCost": 275
+  }
+}

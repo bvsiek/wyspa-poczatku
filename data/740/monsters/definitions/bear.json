@@ -5,7 +5,7 @@
     "maxHealth": 80,
     "mana": 0,
     "maxMana": 0,
-    "attack": 25,
+    "attack": 22,
     "attackSlowness": 40,
     "attackSpeed": 40,
     "defense": 6,
@@ -16,7 +16,7 @@
   },
   "fluidType": 0,
   "experience": 23,
-  "corpse": 2849,
+  "corpse": 3109,
   "behaviour": {
     "type": 2,
     "fleeHealth": 15,
@@ -34,7 +34,7 @@
   "loot": [
     {
       "id": 2671,
-      "probability": 0.4,
+      "probability": 0.8,
       "min": 1,
       "max": 2
     },
@@ -44,5 +44,29 @@
       "min": 1,
       "max": 4
     }
-  ]
+  ],
+  "tfs": {
+    "nameDescription": "a bear",
+    "race": "blood",
+    "armor": 6,
+    "defense": 6,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 300
+  }
 }

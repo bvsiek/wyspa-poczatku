@@ -1,0 +1,120 @@
+{
+  "creatureStatistics": {
+    "name": "Dwarf soldier",
+    "health": 135,
+    "maxHealth": 135,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 55,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 9,
+    "speed": 88,
+    "outfit": {
+      "id": 71
+    }
+  },
+  "fluidType": 0,
+  "experience": 70,
+  "corpse": 2985,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Hail Durin!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2787,
+      "probability": 0.8,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 12
+    },
+    {
+      "id": 2543,
+      "probability": 0.8,
+      "min": 1,
+      "max": 4
+    },
+    {
+      "id": 2554,
+      "probability": 0.2
+    },
+    {
+      "id": 2481,
+      "probability": 0.24
+    },
+    {
+      "id": 2464,
+      "probability": 0.18
+    },
+    {
+      "id": 2378,
+      "probability": 0.05
+    },
+    {
+      "id": 2525,
+      "probability": 0.1
+    },
+    {
+      "id": 2455,
+      "probability": 0.08
+    },
+    {
+      "id": 2208,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dwarf soldier",
+    "race": "blood",
+    "armor": 9,
+    "defense": 20,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 2000,
+        "chance": 13,
+        "range": 7,
+        "min": -20,
+        "max": -40,
+        "attributes": {
+          "shootEffect": "bolt"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 360
+  }
+}

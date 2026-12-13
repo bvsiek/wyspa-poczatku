@@ -1,0 +1,72 @@
+{
+  "creatureStatistics": {
+    "name": "Cobra",
+    "health": 65,
+    "maxHealth": 65,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 25,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 60,
+    "outfit": {
+      "id": 81
+    }
+  },
+  "fluidType": 0,
+  "experience": 30,
+  "corpse": 3007,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Zzzzzz"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a cobra",
+    "race": "blood",
+    "armor": 1,
+    "defense": 6,
+    "spells": [
+      {
+        "name": "poisoncondition",
+        "interval": 2000,
+        "chance": 25,
+        "range": 5,
+        "min": -14,
+        "max": -26,
+        "attributes": {
+          "shooteffect": "poison"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 275
+  }
+}

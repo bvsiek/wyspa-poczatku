@@ -1,0 +1,60 @@
+{
+  "creatureStatistics": {
+    "name": "Slime",
+    "health": 150,
+    "maxHealth": 150,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 68,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 3,
+    "speed": 60,
+    "outfit": {
+      "id": 19
+    }
+  },
+  "fluidType": 1,
+  "experience": 0,
+  "corpse": 1490,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Blubb"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [],
+  "tfs": {
+    "nameDescription": "a slime",
+    "race": "venom",
+    "armor": 3,
+    "defense": 10,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 0,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

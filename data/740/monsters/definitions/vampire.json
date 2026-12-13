@@ -1,0 +1,146 @@
+{
+  "creatureStatistics": {
+    "name": "Vampire",
+    "health": 450,
+    "maxHealth": 450,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 158,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 27,
+    "speed": 110,
+    "outfit": {
+      "id": 68
+    }
+  },
+  "fluidType": 2,
+  "experience": 290,
+  "corpse": 2956,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "BLOOD!",
+        "Let me kiss your neck.",
+        "I smell warm blood.",
+        "I call you, my bats! Come!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.3,
+      "min": 1,
+      "max": 20
+    },
+    {
+      "id": 2144,
+      "probability": 0.03
+    },
+    {
+      "id": 2149,
+      "probability": 0.003
+    },
+    {
+      "id": 2229,
+      "probability": 0.2
+    },
+    {
+      "id": 2032,
+      "probability": 0.22
+    },
+    {
+      "id": 2747,
+      "probability": 0.36
+    },
+    {
+      "id": 2479,
+      "probability": 0.008
+    },
+    {
+      "id": 2649,
+      "probability": 0.16
+    },
+    {
+      "id": 2172,
+      "probability": 0.003
+    },
+    {
+      "id": 2383,
+      "probability": 0.02
+    },
+    {
+      "id": 2412,
+      "probability": 0.3
+    },
+    {
+      "id": 2396,
+      "probability": 0.006
+    },
+    {
+      "id": 2534,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a vampire",
+    "race": "undead",
+    "armor": 27,
+    "defense": 38,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 20,
+        "range": 1,
+        "min": -55,
+        "max": -105,
+        "attributes": {}
+      },
+      {
+        "name": "paralyze_vampire",
+        "interval": 2000,
+        "chance": 12,
+        "range": 7,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "outfit",
+        "interval": 2000,
+        "chance": 1,
+        "monster": "bat",
+        "duration": 6000
+      }
+    ],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 0
+  }
+}

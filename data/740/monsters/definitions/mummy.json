@@ -1,0 +1,128 @@
+{
+  "creatureStatistics": {
+    "name": "Mummy",
+    "health": 240,
+    "maxHealth": 240,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 96,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 14,
+    "speed": 75,
+    "outfit": {
+      "id": 65
+    }
+  },
+  "fluidType": 2,
+  "experience": 150,
+  "corpse": 2949,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "I will ssswallow your sssoul!",
+        "Ahkahra exura belil mort!",
+        "Yohag Sssetham!",
+        "I will tassste life again!",
+        "Mort ulhegh dakh visss.",
+        "Flesssh to dussst!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 80
+    },
+    {
+      "id": 2144,
+      "probability": 0.02
+    },
+    {
+      "id": 2124,
+      "probability": 0.03
+    },
+    {
+      "id": 2134,
+      "probability": 0.08
+    },
+    {
+      "id": 2411,
+      "probability": 0.05
+    },
+    {
+      "id": 2406,
+      "probability": 0.16
+    },
+    {
+      "id": 2529,
+      "probability": 0.003
+    },
+    {
+      "id": 2170,
+      "probability": 0.003
+    },
+    {
+      "id": 2161,
+      "probability": 0.1
+    },
+    {
+      "id": 2162,
+      "probability": 0.32
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a mummy",
+    "race": "undead",
+    "armor": 14,
+    "defense": 32,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 15,
+        "range": 1,
+        "min": -30,
+        "max": -40,
+        "attributes": {}
+      },
+      {
+        "name": "paralyze_mummy",
+        "interval": 2000,
+        "chance": 8,
+        "range": 7,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [
+      "poison",
+      "lifedrain",
+      "paralyze",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 510
+  }
+}

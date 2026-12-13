@@ -1,0 +1,64 @@
+{
+  "creatureStatistics": {
+    "name": "Crab",
+    "health": 55,
+    "maxHealth": 55,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 27,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 28,
+    "speed": 100,
+    "outfit": {
+      "id": 112
+    }
+  },
+  "fluidType": 0,
+  "experience": 30,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2667,
+      "probability": 0.4
+    },
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 10
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a crab",
+    "race": "blood",
+    "armor": 28,
+    "defense": 30,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 305
+  }
+}

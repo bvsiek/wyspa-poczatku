@@ -1,0 +1,68 @@
+{
+  "creatureStatistics": {
+    "name": "Centipede",
+    "health": 70,
+    "maxHealth": 70,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 49,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 8,
+    "speed": 83,
+    "outfit": {
+      "id": 124
+    }
+  },
+  "fluidType": 1,
+  "experience": 30,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 15
+    },
+    {
+      "id": 2376,
+      "probability": 0.06
+    },
+    {
+      "id": 2398,
+      "probability": 0.09
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a centipede",
+    "race": "venom",
+    "armor": 8,
+    "defense": 9,
+    "spells": [],
+    "defenseSpells": [],
+    "immunities": [
+      "poison"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 335
+  }
+}

@@ -47,7 +47,7 @@
         {
           "name": "Spear",
           "id": 2389,
-          "price": 10,
+          "price": 20,
           "sell": true
         },
         {
@@ -78,6 +78,36 @@
           "name": "Mace",
           "id": 2398,
           "price": 90,
+          "sell": true
+        },
+        {
+          "name": "Crossbow",
+          "id": 2455,
+          "price": 360,
+          "sell": true
+        },
+        {
+          "name": "Bow",
+          "id": 2456,
+          "price": 200,
+          "sell": true
+        },
+        {
+          "name": "Poison Arrow",
+          "id": 2545,
+          "price": 18,
+          "sell": true
+        },
+        {
+          "name": "Bolt",
+          "id": 2543,
+          "price": 3,
+          "sell": true
+        },
+        {
+          "name": "Arrow",
+          "id": 2544,
+          "price": 2,
           "sell": true
         }
       ]

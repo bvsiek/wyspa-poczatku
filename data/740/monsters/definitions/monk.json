@@ -1,0 +1,126 @@
+{
+  "creatureStatistics": {
+    "name": "Monk",
+    "health": 240,
+    "maxHealth": 240,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 137,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 25,
+    "speed": 120,
+    "outfit": {
+      "id": 57
+    }
+  },
+  "fluidType": 0,
+  "experience": 200,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "I will punish the sinners!",
+        "A prayer to the almighty one.",
+        "Repent Heretic!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2689,
+      "probability": 0.4
+    },
+    {
+      "id": 2148,
+      "probability": 0.3,
+      "min": 1,
+      "max": 18
+    },
+    {
+      "id": 2015,
+      "probability": 0.018
+    },
+    {
+      "id": 2177,
+      "probability": 0.02
+    },
+    {
+      "id": 1949,
+      "probability": 0.4
+    },
+    {
+      "id": 2193,
+      "probability": 0.003
+    },
+    {
+      "id": 2642,
+      "probability": 0.16
+    },
+    {
+      "id": 2467,
+      "probability": 0.11
+    },
+    {
+      "id": 1987,
+      "probability": 0.26
+    },
+    {
+      "id": 2401,
+      "probability": 0.22
+    },
+    {
+      "id": 2166,
+      "probability": 0.003
+    },
+    {
+      "id": 2044,
+      "probability": 0.2
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a monk",
+    "race": "blood",
+    "armor": 25,
+    "defense": 52,
+    "spells": [],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 17,
+        "min": 30,
+        "max": 50
+      },
+      {
+        "name": "haste_monk",
+        "interval": 2000,
+        "chance": 10
+      }
+    ],
+    "immunities": [
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 600
+  }
+}

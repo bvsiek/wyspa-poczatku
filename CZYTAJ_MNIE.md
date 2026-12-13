@@ -34,27 +34,16 @@ Najlepiej grać w poziomie. Na urządzeniu dotykowym po wejściu do gry pojawiaj
 
 Na komputerze sterowanie dotykowe można włączyć do testów, dopisując `?dotyk` do adresu, np. http://127.0.0.1:8000/?dotyk.
 
-## Dane z TibiaWiki
-- **Potwory:** HP, doświadczenie, prędkość i maksymalne obrażenia pochodzą z tabel TibiaWiki (List of Creatures, Summoned Creature). Prędkość jest w obecnej skali Tibii. Wyjątek to rotworm: TibiaWiki nie podaje jego prędkości, więc wpisałem połowę wartości z 7.x, czyli 58. Loot pochodzi z danych 7.x (OTHire).
+## Dane z TFS 7.4 (theforgottenserver-7.4)
+Potwory, przedmioty, czary i sklepy pochodzą z plików XML serwera https://github.com/bvsiek/theforgottenserver-7.4. Import robi skrypt `narzedzia/import_tfs.py <ścieżka>/server/data`.
 
-| Potwór | HP | Exp | Prędkość | Maks. obrażenia |
-|---|---|---|---|---|
-| Rat | 20 | 5 | 67 | 8 |
-| Cave Rat | 30 | 10 | 75 | 10 |
-| Rabbit | 15 | 0 | 90 | 0 |
-| Deer | 25 | 0 | 98 | 1 |
-| Snake | 15 | 10 | 60 | 9 |
-| Spider | 20 | 12 | 76 | 9 |
-| Bug | 29 | 18 | 80 | 23 |
-| Wolf | 25 | 18 | 82 | 17 |
-| Troll | 50 | 20 | 63 | 15 |
-| Poison Spider | 26 | 22 | 80 | 22 |
-| Bear | 80 | 23 | 78 | 25 |
-| Orc | 70 | 25 | 75 | 35 |
-| Skeleton | 50 | 35 | 77 | 30 |
-| Rotworm | 65 | 40 | 58 | 40 |
-| Minotaur | 100 | 50 | 84 | 45 |
+- **Potwory (122):** HP, doświadczenie, atak wręcz (wzór TFS z umiejętności i ataku), pancerz, ciało, loot i okrzyki. Prędkość jest podzielona przez 2, bo TFS 7.4 ma starą, podwójną skalę, a silnik liczy według obecnych wzorów Tibii. Czary potworów, odporności i obrona są zapisane w polu `tfs` każdego potwora. Silnik jeszcze ich nie używa.
+- **Przedmioty:** atrybuty z `items.xml` nadpisują dane silnika, np. waga, atak, obrona, pancerz, slot, typ broni, zasięg, pojemność, rozkład i ładunki.
+- **Sklepy:** towary NPC z TFS trafiły do NPC na wyspie. Kowal dostał broń dystansową od Tyorica, Zielarka narzędzia od Riony, Kapłanka runy i mikstury od Eryna, a Skryba paczki i listy od Deruna.
+- **Czary i runy (130):** spis jest w `data/740/tfs/spells.json`. Czekają na zaimplementowanie w silniku.
+- Na wyspie są tylko potwory z Rookgaardu, ale `/spawn <numer>` przywoła każdego z 122. Numery są w `data/740/monsters/definitions.json`.
 
+## Wcześniejsze źródła (TibiaWiki)
 - **Ceny w sklepach:**
   - Broń jest w cenach Obiego. Maczuga kosztuje 90.
   - Zbroje, tarcze i narzędzia są w cenach Lee'Delle. Studded armor kosztuje 90, a leather boots 10.

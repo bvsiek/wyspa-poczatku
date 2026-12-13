@@ -1,0 +1,140 @@
+{
+  "creatureStatistics": {
+    "name": "Lizard snakecharmer",
+    "health": 325,
+    "maxHealth": 325,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 35,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 22,
+    "speed": 92,
+    "outfit": {
+      "id": 115
+    }
+  },
+  "fluidType": 0,
+  "experience": 210,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Shhhhhhhh.",
+        "I ssssmell warm blood!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.8,
+      "min": 1,
+      "max": 25
+    },
+    {
+      "id": 2150,
+      "probability": 0.01
+    },
+    {
+      "id": 2817,
+      "probability": 0.7
+    },
+    {
+      "id": 2154,
+      "probability": 0.003
+    },
+    {
+      "id": 2177,
+      "probability": 0.02
+    },
+    {
+      "id": 2237,
+      "probability": 0.398
+    },
+    {
+      "id": 2654,
+      "probability": 0.18
+    },
+    {
+      "id": 2182,
+      "probability": 0.003
+    },
+    {
+      "id": 2181,
+      "probability": 0.02
+    },
+    {
+      "id": 2168,
+      "probability": 0.003
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a lizard snakecharmer",
+    "race": "blood",
+    "armor": 22,
+    "defense": 15,
+    "spells": [
+      {
+        "name": "poisoncondition",
+        "interval": 1000,
+        "chance": 12,
+        "range": 7,
+        "min": -140,
+        "max": -200,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "poison"
+        }
+      },
+      {
+        "name": "poison",
+        "interval": 1000,
+        "chance": 17,
+        "range": 7,
+        "radius": 1,
+        "target": 1,
+        "min": -50,
+        "max": -100,
+        "attributes": {
+          "shootEffect": "poison",
+          "areaEffect": "greenbubble"
+        }
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 1000,
+        "chance": 34,
+        "min": 50,
+        "max": 100
+      }
+    ],
+    "immunities": [
+      "poison",
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 0,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 1,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 15
+    },
+    "summonCost": 0
+  }
+}

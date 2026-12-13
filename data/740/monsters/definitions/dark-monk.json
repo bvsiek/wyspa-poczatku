@@ -1,0 +1,136 @@
+{
+  "creatureStatistics": {
+    "name": "Dark monk",
+    "health": 190,
+    "maxHealth": 190,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 111,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 22,
+    "speed": 115,
+    "outfit": {
+      "id": 225
+    }
+  },
+  "fluidType": 0,
+  "experience": 145,
+  "corpse": 3058,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "This is where your path will end!",
+        "Your end has come.",
+        "You are no match for us!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2689,
+      "probability": 0.4
+    },
+    {
+      "id": 2148,
+      "probability": 0.3,
+      "min": 1,
+      "max": 18
+    },
+    {
+      "id": 1949,
+      "probability": 0.4
+    },
+    {
+      "id": 2015,
+      "probability": 0.18
+    },
+    {
+      "id": 2193,
+      "probability": 0.003
+    },
+    {
+      "id": 2177,
+      "probability": 0.02
+    },
+    {
+      "id": 2642,
+      "probability": 0.16
+    },
+    {
+      "id": 1987,
+      "probability": 0.26
+    },
+    {
+      "id": 2467,
+      "probability": 0.11
+    },
+    {
+      "id": 2166,
+      "probability": 0.003
+    },
+    {
+      "id": 2401,
+      "probability": 0.22
+    },
+    {
+      "id": 2044,
+      "probability": 0.2
+    }
+  ],
+  "tfs": {
+    "nameDescription": "a dark monk",
+    "race": "blood",
+    "armor": 22,
+    "defense": 43,
+    "spells": [
+      {
+        "name": "lifedrain",
+        "interval": 2000,
+        "chance": 12,
+        "range": 1,
+        "min": -25,
+        "max": -49,
+        "attributes": {}
+      }
+    ],
+    "defenseSpells": [
+      {
+        "name": "healing",
+        "interval": 2000,
+        "chance": 12,
+        "min": 25,
+        "max": 49
+      },
+      {
+        "name": "haste_darkmonk",
+        "interval": 2000,
+        "chance": 10
+      }
+    ],
+    "immunities": [
+      "invisible"
+    ],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 0,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 0,
+      "canpushitems": 1,
+      "canpushcreatures": 1,
+      "targetdistance": 1,
+      "staticattack": 90,
+      "runonhealth": 0
+    },
+    "summonCost": 480
+  }
+}

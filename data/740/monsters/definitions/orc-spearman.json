@@ -1,0 +1,102 @@
+{
+  "creatureStatistics": {
+    "name": "Orc spearman",
+    "health": 105,
+    "maxHealth": 105,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 25,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 6,
+    "speed": 88,
+    "outfit": {
+      "id": 50
+    }
+  },
+  "fluidType": 0,
+  "experience": 38,
+  "corpse": 2920,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 10,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Ugaar!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.6
+    },
+    {
+      "id": 2148,
+      "probability": 0.44,
+      "min": 1,
+      "max": 7
+    },
+    {
+      "id": 2220,
+      "probability": 0.154
+    },
+    {
+      "id": 2482,
+      "probability": 0.18
+    },
+    {
+      "id": 2468,
+      "probability": 0.2
+    },
+    {
+      "id": 2420,
+      "probability": 0.2
+    },
+    {
+      "id": 2389,
+      "probability": 0.46
+    }
+  ],
+  "tfs": {
+    "nameDescription": "an orc spearman",
+    "race": "blood",
+    "armor": 6,
+    "defense": 12,
+    "spells": [
+      {
+        "name": "physical",
+        "checkshield": 1,
+        "interval": 1000,
+        "chance": 7,
+        "range": 7,
+        "min": -16,
+        "max": -40,
+        "attributes": {
+          "shootEffect": "spear"
+        }
+      }
+    ],
+    "defenseSpells": [],
+    "immunities": [],
+    "elements": {},
+    "flags": {
+      "attackable": 1,
+      "hostile": 1,
+      "summonable": 1,
+      "convinceable": 1,
+      "illusionable": 1,
+      "pushable": 1,
+      "canpushitems": 0,
+      "canpushcreatures": 0,
+      "targetdistance": 4,
+      "staticattack": 90,
+      "runonhealth": 10
+    },
+    "summonCost": 310
+  }
+}
