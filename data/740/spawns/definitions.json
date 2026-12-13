@@ -1,0 +1,794 @@
+[
+ {
+  "mid": 2,
+  "name": "rabbit",
+  "position": {
+   "x": 208,
+   "y": 152,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 2,
+  "name": "rabbit",
+  "position": {
+   "x": 157,
+   "y": 184,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 2,
+  "name": "rabbit",
+  "position": {
+   "x": 158,
+   "y": 191,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 2,
+  "name": "rabbit",
+  "position": {
+   "x": 201,
+   "y": 189,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 210,
+   "y": 195,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 174,
+   "y": 191,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 154,
+   "y": 195,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 3,
+  "name": "deer",
+  "position": {
+   "x": 132,
+   "y": 156,
+   "z": 8
+  },
+  "radius": 5,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 3,
+  "name": "deer",
+  "position": {
+   "x": 217,
+   "y": 219,
+   "z": 8
+  },
+  "radius": 5,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 3,
+  "name": "deer",
+  "position": {
+   "x": 141,
+   "y": 200,
+   "z": 8
+  },
+  "radius": 5,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 3,
+  "name": "deer",
+  "position": {
+   "x": 176,
+   "y": 146,
+   "z": 8
+  },
+  "radius": 5,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 7,
+  "name": "wolf",
+  "position": {
+   "x": 182,
+   "y": 121,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 7,
+  "name": "wolf",
+  "position": {
+   "x": 131,
+   "y": 133,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 7,
+  "name": "wolf",
+  "position": {
+   "x": 178,
+   "y": 115,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 7,
+  "name": "wolf",
+  "position": {
+   "x": 190,
+   "y": 140,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 10,
+  "name": "bear",
+  "position": {
+   "x": 117,
+   "y": 185,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 180
+ },
+ {
+  "mid": 10,
+  "name": "bear",
+  "position": {
+   "x": 145,
+   "y": 159,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 180
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 183,
+   "y": 218,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 167,
+   "y": 209,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 164,
+   "y": 220,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 169,
+   "y": 194,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 6,
+  "name": "bug",
+  "position": {
+   "x": 217,
+   "y": 170,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 6,
+  "name": "bug",
+  "position": {
+   "x": 214,
+   "y": 155,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 6,
+  "name": "bug",
+  "position": {
+   "x": 238,
+   "y": 176,
+   "z": 8
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 5,
+  "name": "spider",
+  "position": {
+   "x": 195,
+   "y": 151,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 5,
+  "name": "spider",
+  "position": {
+   "x": 119,
+   "y": 163,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 5,
+  "name": "spider",
+  "position": {
+   "x": 132,
+   "y": 164,
+   "z": 8
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 166,
+   "y": 177,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 45
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 166,
+   "y": 163,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 45
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 181,
+   "y": 171,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 45
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 192,
+   "y": 165,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 45
+ },
+ {
+  "mid": 0,
+  "name": "rat",
+  "position": {
+   "x": 197,
+   "y": 159,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 45
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 194,
+   "y": 177,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 170,
+   "y": 159,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 195,
+   "y": 171,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 60
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 238,
+   "y": 144,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 234,
+   "y": 146,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 236,
+   "y": 145,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 240,
+   "y": 142,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 238,
+   "y": 139,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 8,
+  "name": "troll",
+  "position": {
+   "x": 240,
+   "y": 144,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 198,
+   "y": 152,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 192,
+   "y": 142,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 196,
+   "y": 148,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 1,
+  "name": "cave rat",
+  "position": {
+   "x": 196,
+   "y": 152,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 60
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 195,
+   "y": 142,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 120
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 192,
+   "y": 141,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 120
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 196,
+   "y": 147,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 120
+ },
+ {
+  "mid": 9,
+  "name": "poison spider",
+  "position": {
+   "x": 189,
+   "y": 223,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 9,
+  "name": "poison spider",
+  "position": {
+   "x": 199,
+   "y": 218,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 9,
+  "name": "poison spider",
+  "position": {
+   "x": 195,
+   "y": 221,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 90
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 193,
+   "y": 213,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 90
+ },
+ {
+  "mid": 4,
+  "name": "snake",
+  "position": {
+   "x": 185,
+   "y": 219,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 90
+ },
+ {
+  "mid": 12,
+  "name": "skeleton",
+  "position": {
+   "x": 118,
+   "y": 181,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 12,
+  "name": "skeleton",
+  "position": {
+   "x": 107,
+   "y": 192,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 12,
+  "name": "skeleton",
+  "position": {
+   "x": 107,
+   "y": 193,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 12,
+  "name": "skeleton",
+  "position": {
+   "x": 114,
+   "y": 180,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 11,
+  "name": "orc",
+  "position": {
+   "x": 129,
+   "y": 133,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 11,
+  "name": "orc",
+  "position": {
+   "x": 132,
+   "y": 135,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 11,
+  "name": "orc",
+  "position": {
+   "x": 135,
+   "y": 131,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 132,
+   "y": 129,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 133,
+   "y": 128,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 13,
+  "name": "rotworm",
+  "position": {
+   "x": 133,
+   "y": 129,
+   "z": 7
+  },
+  "radius": 4,
+  "amount": 2,
+  "respawnTime": 120
+ },
+ {
+  "mid": 14,
+  "name": "minotaur",
+  "position": {
+   "x": 108,
+   "y": 122,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 300
+ },
+ {
+  "mid": 14,
+  "name": "minotaur",
+  "position": {
+   "x": 141,
+   "y": 122,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 300
+ },
+ {
+  "mid": 14,
+  "name": "minotaur",
+  "position": {
+   "x": 106,
+   "y": 104,
+   "z": 7
+  },
+  "radius": 3,
+  "amount": 1,
+  "respawnTime": 300
+ }
+]

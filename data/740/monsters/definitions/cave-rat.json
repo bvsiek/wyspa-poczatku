@@ -1,0 +1,50 @@
+{
+  "creatureStatistics": {
+    "name": "Cave Rat",
+    "health": 30,
+    "maxHealth": 30,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 10,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 75,
+    "outfit": {
+      "id": 56
+    }
+  },
+  "fluidType": 0,
+  "experience": 10,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 3,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Meep!",
+        "Meeeeep!"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2687,
+      "probability": 0.01
+    },
+    {
+      "id": 2696,
+      "probability": 0.3
+    },
+    {
+      "id": 2148,
+      "probability": 0.85,
+      "min": 1,
+      "max": 2
+    }
+  ]
+}

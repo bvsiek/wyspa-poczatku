@@ -1,0 +1,55 @@
+{
+  "creatureStatistics": {
+    "name": "Skryba Lech",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 1,
+    "attackSlowness": 40,
+    "defense": 5,
+    "speed": 60,
+    "outfit": {
+      "id": 62,
+      "details": {
+        "head": 0,
+        "body": 0,
+        "legs": 0,
+        "feet": 0
+      }
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "openDoors": false,
+    "ignoreCharacters": true
+  },
+  "conversation": {
+    "hearingRange": 4,
+    "keywords": {
+      "depozyt": "Skrzynia obok mnie to twoj depozyt. Rzeczy w niej sa bezpieczne.",
+      "job": "Pilnuje depozytow mieszkancow wyspy."
+    },
+    "trade": {
+      "items": []
+    },
+    "farewells": [
+      "bye",
+      "pa",
+      "do widzenia"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "witaj",
+      "czesc",
+      "dzien dobry"
+    ],
+    "sayings": {
+      "texts": [],
+      "rate": 300,
+      "chance": 0.5
+    },
+    "script": "skryba.js"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "creatureStatistics": {
+    "name": "Snake",
+    "health": 15,
+    "maxHealth": 15,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 9,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 0,
+    "speed": 60,
+    "outfit": {
+      "id": 28
+    }
+  },
+  "fluidType": 0,
+  "experience": 10,
+  "corpse": 2817,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Zzzzzzt"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": []
+}

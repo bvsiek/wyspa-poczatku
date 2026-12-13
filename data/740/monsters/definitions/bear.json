@@ -1,0 +1,48 @@
+{
+  "creatureStatistics": {
+    "name": "Bear",
+    "health": 80,
+    "maxHealth": 80,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 25,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 6,
+    "speed": 78,
+    "outfit": {
+      "id": 16
+    }
+  },
+  "fluidType": 0,
+  "experience": 23,
+  "corpse": 2849,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grrrr",
+        "Groar"
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2671,
+      "probability": 0.4,
+      "min": 1,
+      "max": 2
+    },
+    {
+      "id": 2666,
+      "probability": 0.7,
+      "min": 1,
+      "max": 4
+    }
+  ]
+}

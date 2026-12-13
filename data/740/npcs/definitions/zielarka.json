@@ -1,0 +1,118 @@
+{
+  "creatureStatistics": {
+    "name": "Zielarka Jagna",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 1,
+    "attackSlowness": 40,
+    "defense": 5,
+    "speed": 60,
+    "outfit": {
+      "id": 61,
+      "details": {
+        "head": 0,
+        "body": 0,
+        "legs": 0,
+        "feet": 0
+      }
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "openDoors": false,
+    "ignoreCharacters": true
+  },
+  "conversation": {
+    "hearingRange": 4,
+    "keywords": {
+      "job": "Zbieram ziola i sprzedaje zapasy na wyprawy.",
+      "lina": "Lina przyda ci sie w jaskiniach."
+    },
+    "trade": {
+      "items": [
+        {
+          "name": "Bread",
+          "id": 2689,
+          "price": 3,
+          "sell": true
+        },
+        {
+          "name": "Cheese",
+          "id": 2696,
+          "price": 5,
+          "sell": true
+        },
+        {
+          "name": "Ham",
+          "id": 2671,
+          "price": 8,
+          "sell": true
+        },
+        {
+          "name": "Meat",
+          "id": 2666,
+          "price": 5,
+          "sell": true
+        },
+        {
+          "name": "Torch",
+          "id": 2050,
+          "price": 2,
+          "sell": true
+        },
+        {
+          "name": "Rope",
+          "id": 2120,
+          "price": 45,
+          "sell": true
+        },
+        {
+          "name": "Shovel",
+          "id": 2554,
+          "price": 9,
+          "sell": true
+        },
+        {
+          "name": "Backpack",
+          "id": 1988,
+          "price": 9,
+          "sell": true
+        },
+        {
+          "name": "Bag",
+          "id": 1987,
+          "price": 4,
+          "sell": true
+        },
+        {
+          "name": "Fishing Rod",
+          "id": 2580,
+          "price": 140,
+          "sell": true
+        }
+      ]
+    },
+    "farewells": [
+      "bye",
+      "pa",
+      "do widzenia"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "witaj",
+      "czesc",
+      "dzien dobry"
+    ],
+    "sayings": {
+      "texts": [
+        "Swieze jedzenie, tanio!"
+      ],
+      "rate": 300,
+      "chance": 0.5
+    },
+    "script": "zielarka.js"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "creatureStatistics": {
+    "name": "Poison Spider",
+    "health": 26,
+    "maxHealth": 26,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 22,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 2,
+    "speed": 80,
+    "outfit": {
+      "id": 36
+    }
+  },
+  "fluidType": 1,
+  "experience": 22,
+  "corpse": 2848,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 6,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.25,
+      "min": 1,
+      "max": 4
+    }
+  ]
+}

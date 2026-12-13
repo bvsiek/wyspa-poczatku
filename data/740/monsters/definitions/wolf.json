@@ -1,0 +1,34 @@
+{
+  "creatureStatistics": {
+    "name": "Wolf",
+    "health": 25,
+    "maxHealth": 25,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 17,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 82,
+    "outfit": {
+      "id": 27
+    }
+  },
+  "fluidType": 0,
+  "experience": 18,
+  "corpse": 2826,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 8,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.5,
+      "min": 1,
+      "max": 2
+    }
+  ]
+}

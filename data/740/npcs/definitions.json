@@ -1,0 +1,56 @@
+{
+  "kaplanka": {
+    "position": {
+      "x": 171,
+      "y": 164,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "kaplanka.json"
+  },
+  "kowal": {
+    "position": {
+      "x": 190,
+      "y": 164,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "kowal.json"
+  },
+  "zielarka": {
+    "position": {
+      "x": 171,
+      "y": 177,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "zielarka.json"
+  },
+  "zbrojmistrzyni": {
+    "position": {
+      "x": 190,
+      "y": 177,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "zbrojmistrzyni.json"
+  },
+  "skryba": {
+    "position": {
+      "x": 181,
+      "y": 176,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "skryba.json"
+  },
+  "kapitan": {
+    "position": {
+      "x": 246,
+      "y": 174,
+      "z": 8
+    },
+    "enabled": true,
+    "definition": "kapitan.json"
+  }
+}

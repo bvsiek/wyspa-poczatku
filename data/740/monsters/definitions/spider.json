@@ -1,0 +1,34 @@
+{
+  "creatureStatistics": {
+    "name": "Spider",
+    "health": 20,
+    "maxHealth": 20,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 9,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 2,
+    "speed": 76,
+    "outfit": {
+      "id": 30
+    }
+  },
+  "fluidType": 1,
+  "experience": 12,
+  "corpse": 3068,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 6,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.35,
+      "min": 1,
+      "max": 5
+    }
+  ]
+}

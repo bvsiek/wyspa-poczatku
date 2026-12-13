@@ -1,0 +1,63 @@
+/* Sterowanie dotykowe: ukryte na komputerze, widoczne na telefonie/tablecie */
+#touch-dpad, #touch-actions { display: none; }
+
+body.touch-enabled {
+  touch-action: none;
+  overscroll-behavior: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body.touch-enabled.touch-ingame #touch-dpad {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  grid-template-rows: repeat(3, 80px);
+  gap: 6px;
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 9000;
+  touch-action: none;
+}
+
+body.touch-enabled.touch-ingame #touch-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  z-index: 9000;
+  touch-action: none;
+}
+
+.touch-dpad-button, .touch-action-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: rgba(20, 20, 24, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  color: rgba(255, 255, 255, 0.85);
+  font: bold 34px sans-serif;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.touch-action-button {
+  width: 112px;
+  height: 68px;
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+#touch-target { background: rgba(160, 30, 30, 0.5); }
+#touch-stop { background: rgba(70, 70, 70, 0.5); }
+#touch-chat { background: rgba(30, 80, 150, 0.5); }
+
+.touch-dpad-button.pressed, .touch-action-button.pressed {
+  background: rgba(255, 255, 255, 0.35);
+  color: #000;
+}
+
+.touch-dpad-center { pointer-events: none; }

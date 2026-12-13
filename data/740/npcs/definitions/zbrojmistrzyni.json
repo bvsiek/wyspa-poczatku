@@ -1,0 +1,129 @@
+{
+  "creatureStatistics": {
+    "name": "Zbrojmistrzyni Hela",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 1,
+    "attackSlowness": 40,
+    "defense": 5,
+    "speed": 60,
+    "outfit": {
+      "id": 60,
+      "details": {
+        "head": 0,
+        "body": 0,
+        "legs": 0,
+        "feet": 0
+      }
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "openDoors": false,
+    "ignoreCharacters": true
+  },
+  "conversation": {
+    "hearingRange": 4,
+    "keywords": {
+      "job": "Sprzedaje zbroje, helmy i tarcze."
+    },
+    "trade": {
+      "items": [
+        {
+          "name": "Leather Helmet",
+          "id": 2461,
+          "price": 11,
+          "sell": true
+        },
+        {
+          "name": "Leather Armor",
+          "id": 2467,
+          "price": 22,
+          "sell": true
+        },
+        {
+          "name": "Leather Legs",
+          "id": 2649,
+          "price": 9,
+          "sell": true
+        },
+        {
+          "name": "Leather Boots",
+          "id": 2643,
+          "price": 10,
+          "sell": true
+        },
+        {
+          "name": "Studded Helmet",
+          "id": 2482,
+          "price": 58,
+          "sell": true
+        },
+        {
+          "name": "Chain Helmet",
+          "id": 2458,
+          "price": 49,
+          "sell": true
+        },
+        {
+          "name": "Studded Armor",
+          "id": 2484,
+          "price": 90,
+          "sell": true
+        },
+        {
+          "name": "Wooden Shield",
+          "id": 2512,
+          "price": 13,
+          "sell": true
+        },
+        {
+          "name": "Studded Shield",
+          "id": 2526,
+          "price": 47,
+          "sell": true
+        },
+        {
+          "name": "Jacket",
+          "id": 2650,
+          "price": 9,
+          "sell": true
+        },
+        {
+          "name": "Coat",
+          "id": 2651,
+          "price": 7,
+          "sell": true
+        },
+        {
+          "name": "Doublet",
+          "id": 2485,
+          "price": 14,
+          "sell": true
+        }
+      ]
+    },
+    "farewells": [
+      "bye",
+      "pa",
+      "do widzenia"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "witaj",
+      "czesc",
+      "dzien dobry"
+    ],
+    "sayings": {
+      "texts": [
+        "Bez zbroi daleko nie zajdziesz!"
+      ],
+      "rate": 300,
+      "chance": 0.5
+    },
+    "script": "zbrojmistrzyni.js"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "creatureStatistics": {
+    "name": "Kowal Bogdan",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 1,
+    "attackSlowness": 40,
+    "defense": 5,
+    "speed": 60,
+    "outfit": {
+      "id": 59,
+      "details": {
+        "head": 0,
+        "body": 0,
+        "legs": 0,
+        "feet": 0
+      }
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "openDoors": false,
+    "ignoreCharacters": true
+  },
+  "conversation": {
+    "hearingRange": 4,
+    "keywords": {
+      "job": "Kuje bron dla mlodych poszukiwaczy przygod.",
+      "bron": "Mam sztylety, topory, szable i miecze. Zapytaj o \\\\\"oferte\\\\\"."
+    },
+    "trade": {
+      "items": [
+        {
+          "name": "Dagger",
+          "id": 2379,
+          "price": 5,
+          "sell": true
+        },
+        {
+          "name": "Hand Axe",
+          "id": 2380,
+          "price": 8,
+          "sell": true
+        },
+        {
+          "name": "Spear",
+          "id": 2389,
+          "price": 10,
+          "sell": true
+        },
+        {
+          "name": "Rapier",
+          "id": 2384,
+          "price": 15,
+          "sell": true
+        },
+        {
+          "name": "Axe",
+          "id": 2386,
+          "price": 20,
+          "sell": true
+        },
+        {
+          "name": "Sabre",
+          "id": 2385,
+          "price": 25,
+          "sell": true
+        },
+        {
+          "name": "Short Sword",
+          "id": 2406,
+          "price": 30,
+          "sell": true
+        },
+        {
+          "name": "Mace",
+          "id": 2398,
+          "price": 90,
+          "sell": true
+        }
+      ]
+    },
+    "farewells": [
+      "bye",
+      "pa",
+      "do widzenia"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "witaj",
+      "czesc",
+      "dzien dobry"
+    ],
+    "sayings": {
+      "texts": [
+        "Dobra bron to podstawa!"
+      ],
+      "rate": 300,
+      "chance": 0.5
+    },
+    "script": "kowal.js"
+  }
+}

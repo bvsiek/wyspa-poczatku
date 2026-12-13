@@ -1,0 +1,58 @@
+{
+  "creatureStatistics": {
+    "name": "Kaplanka Wieslawa",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 1,
+    "attackSlowness": 40,
+    "defense": 5,
+    "speed": 60,
+    "outfit": {
+      "id": 58,
+      "details": {
+        "head": 0,
+        "body": 0,
+        "legs": 0,
+        "feet": 0
+      }
+    }
+  },
+  "behaviour": {
+    "wanderRange": 2,
+    "openDoors": false,
+    "ignoreCharacters": true
+  },
+  "conversation": {
+    "hearingRange": 4,
+    "keywords": {
+      "swiatynia": "To tu odradzaja sie polegli bohaterowie wyspy.",
+      "wyspa": "To Wyspa Poczatku. Gdy osiagniesz 8 poziom, Kapitan Zbyszek zabierze cie na kontynent.",
+      "job": "Jestem kaplanka tej swiatyni. Lecze rannych."
+    },
+    "trade": {
+      "items": []
+    },
+    "farewells": [
+      "bye",
+      "pa",
+      "do widzenia"
+    ],
+    "greetings": [
+      "hello",
+      "hi",
+      "witaj",
+      "czesc",
+      "dzien dobry"
+    ],
+    "sayings": {
+      "texts": [
+        "Ranni? Przyjdzcie do swiatyni!"
+      ],
+      "rate": 300,
+      "chance": 0.5
+    },
+    "script": "kaplanka.js"
+  }
+}

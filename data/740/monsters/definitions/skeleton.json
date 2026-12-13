@@ -1,0 +1,62 @@
+{
+  "creatureStatistics": {
+    "name": "Skeleton",
+    "health": 50,
+    "maxHealth": 50,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 30,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 2,
+    "speed": 77,
+    "outfit": {
+      "id": 33
+    }
+  },
+  "fluidType": 0,
+  "experience": 35,
+  "corpse": 2843,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 0,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2148,
+      "probability": 0.45,
+      "min": 1,
+      "max": 10
+    },
+    {
+      "id": 2230,
+      "probability": 0.5
+    },
+    {
+      "id": 2473,
+      "probability": 0.08
+    },
+    {
+      "id": 2050,
+      "probability": 0.5
+    },
+    {
+      "id": 2398,
+      "probability": 0.2
+    },
+    {
+      "id": 2388,
+      "probability": 0.25
+    },
+    {
+      "id": 2376,
+      "probability": 0.02
+    },
+    {
+      "id": 2511,
+      "probability": 0.12
+    }
+  ]
+}

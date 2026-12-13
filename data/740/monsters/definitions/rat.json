@@ -1,0 +1,38 @@
+{
+  "creatureStatistics": {
+    "name": "Rat",
+    "health": 20,
+    "maxHealth": 20,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 8,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 1,
+    "speed": 67,
+    "outfit": {
+      "id": 21
+    }
+  },
+  "fluidType": 0,
+  "experience": 5,
+  "corpse": 2813,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 5,
+    "openDoors": false,
+    "senseInvisible": false
+  },
+  "loot": [
+    {
+      "id": 2696,
+      "probability": 0.4
+    },
+    {
+      "id": 2148,
+      "probability": 0.7,
+      "min": 1,
+      "max": 4
+    }
+  ]
+}

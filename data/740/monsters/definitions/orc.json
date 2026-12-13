@@ -1,0 +1,67 @@
+{
+  "creatureStatistics": {
+    "name": "Orc",
+    "health": 70,
+    "maxHealth": 70,
+    "mana": 0,
+    "maxMana": 0,
+    "attack": 35,
+    "attackSlowness": 40,
+    "attackSpeed": 40,
+    "defense": 4,
+    "speed": 75,
+    "outfit": {
+      "id": 5
+    }
+  },
+  "fluidType": 0,
+  "experience": 25,
+  "corpse": 2820,
+  "behaviour": {
+    "type": 2,
+    "fleeHealth": 15,
+    "openDoors": false,
+    "senseInvisible": false,
+    "sayings": {
+      "texts": [
+        "Grak brrretz!",
+        "Grow truk grrrrr.",
+        "Prek tars, dekklep zurk."
+      ],
+      "slowness": 300,
+      "chance": 0.75
+    }
+  },
+  "loot": [
+    {
+      "id": 2666,
+      "probability": 0.2
+    },
+    {
+      "id": 2148,
+      "probability": 0.85,
+      "min": 1,
+      "max": 8
+    },
+    {
+      "id": 2482,
+      "probability": 0.09
+    },
+    {
+      "id": 2484,
+      "probability": 0.12
+    },
+    {
+      "id": 2386,
+      "probability": 0.08
+    },
+    {
+      "id": 2385,
+      "probability": 0.06
+    },
+    {
+      "id": 2526,
+      "probability": 0.1
+    }
+  ]
+}
