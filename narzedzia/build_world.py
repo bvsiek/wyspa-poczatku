@@ -160,7 +160,7 @@ items = {str(G['grass']): ['tiles', ['grass0', 'grass1', 'grass2', 'grass3', 'gr
          str(G['wood']): ['tile', 'planks'], str(G['marble']): ['tile', 'floor_temple'], str(G['door']): ['named', 'door'], str(G['pier']): ['tile', 'planks'],
          str(G['stairs_down']): ['named', 'stairs_down'], str(G['stairs_up']): ['named', 'stairs_up'], str(G['cave']): ['named', 'cave_floor'], str(G['sewer']): ['tile', 'floor_stone'],
          str(G['wall']): ['tile', 'wall'], str(G['cave_wall']): ['named', 'cave_wall'], str(G['fence']): ['named', 'fence'], str(G['altar']): ['named', 'altar'], str(G['locker']): ['icon', 'chest'],
-         '2700': ['tile', 'tree0'], '2712': ['tile', 'pine0'], '2767': ['tile', 'tree2'], '1285': ['tile', 'rock0'], '1286': ['tile', 'rock1'], '1287': ['tile', 'rock2'], '2016': ['proc', 'splash', [160, 25, 25]]}
+         '2700': ['tile', 'tree0'], '2712': ['tile', 'pine0'], '2767': ['tile', 'tree2'], '1285': ['tile', 'rock0'], '1286': ['tile', 'rock1'], '1287': ['tile', 'rock2']}
 json.dump({'items': items, 'corpses': {str(k): v for k, v in corpses.items()}}, open(os.path.join(OUTDIR, 'map_ids.json'), 'w'), indent=1)
 # ---------------- NPCs
 info = {'temple': epos(ax, ay + 1, 7), 'npcs': [dict(n, pos=epos(n['x'], n['y'] + 1, 7)) for n in M['npc']], 'tiles': ntiles}

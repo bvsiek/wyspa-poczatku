@@ -61,3 +61,6 @@ body.touch-enabled.touch-ingame #touch-actions {
 }
 
 .touch-dpad-center { pointer-events: none; }
+
+/* Okno handlu: towary w kilku rzędach zamiast jednego za szerokiego */
+.offers { display: flex; flex-wrap: wrap; justify-content: center; max-width: 100%; }

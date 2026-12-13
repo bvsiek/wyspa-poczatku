@@ -84,6 +84,6 @@ Poprawki są w `narzedzia/apply.py` i każda jest tam opisana:
 ## Przebudowa (narzedzia/)
 - `mapgen.py` + `render.py` tworzą mapę (`mapa.json`).
 - `build_world.py` robi z mapy plik OTBM oraz potwory, spawny i NPC. Statystyki z TibiaWiki są w tabeli `WIKI`, a ceny na listach NPC.
-- `build_sprites.py` buduje `Tibia.spr` z `sprites.png` Ostępów.
+- `build_sprites.py` buduje `Tibia.spr`: mapa, gracz, NPC i potwory z wyspy pochodzą z `sprites.png` Ostępów, a reszta (przedmioty, efekty, pozostałe potwory) z oryginalnego `Tibia.spr`, podanego jako 7. argument.
 - `build_ui.py` tworzy grafiki interfejsu.
 - `apply.py` instaluje wszystko w czystej kopii silnika.

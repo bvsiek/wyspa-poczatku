@@ -4,6 +4,7 @@ import json, os, struct, sys, math, random
 from PIL import Image, ImageDraw, ImageOps, ImageEnhance
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import dat74
 DAT, DEFS, ATLAS, META, OUT, MAPIDS = sys.argv[1:7]
+ORIG_SPR = sys.argv[7] if len(sys.argv) > 7 else None
 d = dat74.parse(DAT); O = d['objs']; IC, OC, EC, DC = d['counts']
 D = json.load(open(DEFS)); META = json.load(open(META)); A = Image.open(ATLAS).convert('RGBA')
 MAP = json.load(open(MAPIDS))  # id -> painter spec from map converter
@@ -170,6 +171,8 @@ KEYLOOKS = list(MON) + list(PLAYER) + list(NPCLOOK) + [75]
 order = [int(k) for k in MAP['items']] + [IC + l for l in KEYLOOKS] + [int(c) for c in MAP.get('corpses', {})] + list(range(IC + 1, IC + OC + 1)) + list(range(100, IC + 1)) + list(range(IC + OC + 1, IC + OC + EC + DC + 1))
 EFFCOL = [(200, 30, 30), (60, 120, 240), (180, 180, 180), (250, 230, 80), (250, 140, 40), (250, 120, 40), (250, 90, 30), (250, 230, 80), (90, 220, 90), (220, 220, 220), (120, 200, 250), (120, 160, 250),
           (80, 120, 250), (240, 60, 60), (80, 220, 80), (250, 120, 40), (120, 220, 60), (60, 40, 70), (90, 220, 90), (240, 60, 60), (120, 220, 60), (250, 230, 80), (180, 90, 220), (80, 120, 250), (240, 240, 240)]
+if ORIG_SPR:
+    order = [int(k) for k in MAP['items']] + [IC + l for l in KEYLOOKS] + [int(c) for c in MAP.get('corpses', {})]
 seen = set()
 for oid in order:
     if oid in seen: continue
@@ -200,6 +203,7 @@ for oid in order:
                                 if layer == 0 and x == 0 and y == 0:
                                     im = blank(); dr = ImageDraw.Draw(im); dr.ellipse([5, 5, 10, 10], fill=(240, 230, 200), outline=(120, 100, 70))
                             if im is not None: put(sid, up(im))
+                            elif ORIG_SPR: put(sid, Image.new('RGBA', (32, 32), (0, 0, 0, 0)))  # własne obiekty: bez resztek oryginału
 # ---------- write Tibia.spr (7.40 format)
 count = max(max(o['sprites']) for o in O.values()) + 1
 def encode(im):
@@ -218,8 +222,23 @@ data = bytearray(); addr = {}
 base = len(header) + table_len
 blank_addr = base; data += b'\xff\x00\xff' + struct.pack('<H', 0)
 cache = {}
+orig = None
+if ORIG_SPR:
+    ob = open(ORIG_SPR, 'rb').read(); ocount = struct.unpack_from('<H', ob, 4)[0]
+    orig = (ob, ocount)
+def original_record(sid):
+    ob, ocount = orig
+    if sid >= ocount: return None
+    a = struct.unpack_from('<I', ob, 6 + 4 * (sid - 1))[0]
+    if a == 0: return None
+    n = struct.unpack_from('<H', ob, a + 3)[0]
+    return ob[a:a + 5 + n]
 for sid in range(1, count):
     im = assigned.get(sid)
+    if im is None and orig is not None:
+        rec = original_record(sid)
+        if rec is not None:
+            addr[sid] = base + len(data); data += rec; continue
     if im is None: addr[sid] = blank_addr; continue
     enc = encode(im)
     if enc in cache: addr[sid] = cache[enc]; continue
