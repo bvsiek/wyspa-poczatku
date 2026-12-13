@@ -284,3 +284,27 @@ sub('client/index.html', '<meta name="viewport" content="width=device-width, ini
 sub('client/index.html', '<link rel="stylesheet" type="text/css" href="./css/achievement.css">', '<link rel="stylesheet" type="text/css" href="./css/achievement.css">\n  <link rel="stylesheet" type="text/css" href="./css/touch.css">')
 sub('client/index.html', '  <script src="src/index.js"></script>', '  <script src="src/touch.js"></script>\n  <script src="src/index.js"></script>')
 print('ok: touch controls')
+# 22. sterowanie jak w Tibii: lewy klik w potwora = atak, prawy klik = użyj; lista Battle tylko z widocznymi stworzeniami
+shutil.copy(os.path.join(TOUCH, 'wyspa-controls.js'), J('client/src/wyspa-controls.js'))
+sub('client/index.html', '  <script src="src/touch.js"></script>', '  <script src="src/touch.js"></script>\n  <script src="src/wyspa-controls.js"></script>')
+print('ok: controls')
+# 23. loot: gdy lista lootu jest dłuższa niż pojemność ciała, dawniej potwór nie zostawiał NIC - teraz wypełnia ciało do pełna
+sub('src/monster-loot-handler.js', '''  if(this.loots.length > corpse.getSize()) {
+    return console.warn("Corpse loot exceeds the corpse size");
+  }''', '''  let added = 0;''')
+sub('src/monster-loot-handler.js', '''    // Check the probability
+    if(!loot.roll()) {''', '''    // Corpse is full
+    if(added >= corpse.getSize()) {
+      return;
+    }
+
+    // Check the probability
+    if(!loot.roll()) {''')
+sub('src/monster-loot-handler.js', '''    corpse.addFirstEmpty(item);''', '''    corpse.addFirstEmpty(item);
+    added++;''')
+print('ok: loot fill')
+# 24. udźwig (Cap: NaN blokował podnoszenie przedmiotów) i HP > 255 w pakiecie logowania
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import p24; p24.run(E)
+# 25. przenoszenie między pojemnikami (ciało potwora -> plecak) i rozmiar pakietu ruchu
+import p25; p25.run(E)

@@ -9,3 +9,4 @@ accounts.db
 *.log
 .DS_Store
 web/
+__pycache__/

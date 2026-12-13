@@ -80,7 +80,7 @@ ContainerManager.prototype.toggleContainer = function(container) {
    */
 
   // Either open or close it
-  if(this.__openedContainers.has(container.id)) {
+  if(this.__openedContainers.has(this.__containerKey(container))) {
     return this.closeContainer(container);
   }
 
@@ -142,6 +142,29 @@ ContainerManager.prototype.checkContainers = function() {
 
 }
 
+ContainerManager.prototype.__containerKey = function(container) {
+
+  /*
+   * Function ContainerManager.__containerKey
+   * Unique key of an opened container (the client refers to containers by this identifier)
+   */
+
+  if(container === this.depot) {
+    return CONST.CONTAINER.DEPOT;
+  }
+
+  if(container === this.keyring) {
+    return CONST.CONTAINER.KEYRING;
+  }
+
+  if(container.container && container.container.guid !== undefined) {
+    return container.container.guid;
+  }
+
+  return container.id;
+
+}
+
 ContainerManager.prototype.closeContainer = function(container) {
 
   /*
@@ -150,12 +173,12 @@ ContainerManager.prototype.closeContainer = function(container) {
    */
 
   // Guard
-  if(!this.__openedContainers.has(container.id)) {
+  if(!this.__openedContainers.has(this.__containerKey(container))) {
     return;
   }
 
   // Deference the container in a circular way
-  this.__openedContainers.delete(container.id);
+  this.__openedContainers.delete(this.__containerKey(container));
 
   // Close the container
   if(container === this.depot) {
@@ -210,7 +233,7 @@ ContainerManager.prototype.__openContainer = function(container) {
    */
 
   // Is already opened
-  if(this.__openedContainers.has(container.id)) {
+  if(this.__openedContainers.has(this.__containerKey(container))) {
     return;
   }
 
@@ -226,7 +249,7 @@ ContainerManager.prototype.__openContainer = function(container) {
 
   // Open the depot or a simple container
   if(!container.isDepot()) {
-    this.__openedContainers.set(container.id, container);
+    this.__openedContainers.set(this.__containerKey(container), container);
     return this.__player.openContainer(container.id, container.getName(), container.container);
   }
 

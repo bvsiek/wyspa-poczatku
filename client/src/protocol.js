@@ -157,7 +157,7 @@ const ItemMovePacket = function(fromThing, toThing, count) {
    * WRapper for an outfit change packet
    */
   
-  PacketWriter.call(this, CONST.PROTOCOL.CLIENT.THING_MOVE, 17);
+  PacketWriter.call(this, CONST.PROTOCOL.CLIENT.THING_MOVE, 18);
     
   this.__writeGenericMove(fromThing);
   this.__writeGenericMove(toThing);

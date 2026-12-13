@@ -285,8 +285,8 @@ function bootServer() {
   self.gameServer = process.gameServer = new GameServer();
   gameServer.initialize();
 
-  // Autozapis postaci co 15 s (karta przeglądarki może zostać zamknięta bez wylogowania)
-  setInterval(saveAllPlayers, 15000);
+  // Autozapis postaci co 3 s (karta przeglądarki może zostać zamknięta bez wylogowania)
+  setInterval(saveAllPlayers, 3000);
 
   self.postMessage({ "type": "ready" });
 

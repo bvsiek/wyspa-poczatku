@@ -940,13 +940,14 @@ PacketReader.prototype.readPlayerInfo = function() {
     "attackSlowness": this.readUInt8(),
     "equipment": this.readEquipment(),
     "maxCapacity": this.readUInt32(),
+    "capacity": this.readUInt32(),
     "mounts": this.readOutfits(),
     "outfits": this.readOutfits(),
     "spellbook": this.readArray(),
     "friendlist": this.readFriendlist(),
     "outfit": this.readOutfit(),
-    "health": this.readUInt8(),
-    "maxHealth": this.readUInt8(),
+    "health": this.readUInt32(),
+    "maxHealth": this.readUInt32(),
     "conditions": this.readConditions()
   });
 

@@ -21,6 +21,11 @@ PacketHandler.prototype.handlePropertyChange = function(packet) {
       return creature.state.health = packet.value;
     case CONST.PROPERTIES.HEALTH_MAX: 
       return creature.maxHealth = packet.value;
+    case CONST.PROPERTIES.CAPACITY:
+      if(creature === gameClient.player) {
+        return gameClient.player.state.capacity = packet.value;
+      }
+      return;
   }
 
 }

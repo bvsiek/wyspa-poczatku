@@ -96,7 +96,9 @@ Skills.prototype.setMaximumProperties = function() {
   // Add these parameters too
   this.__player.properties.add(CONST.PROPERTIES.HEALTH_MAX, health);
   this.__player.properties.add(CONST.PROPERTIES.MANA_MAX, mana);
-  this.__player.properties.add(CONST.PROPERTIES.CAPACITY_MAX, capacity);
+  // Udźwig w setnych częściach uncji (tak jak wagi przedmiotów); wolny udźwig zmniejsza ekwipunek
+  this.__player.properties.add(CONST.PROPERTIES.CAPACITY_MAX, 100 * capacity);
+  this.__player.properties.add(CONST.PROPERTIES.CAPACITY, 100 * capacity);
 
 }
 

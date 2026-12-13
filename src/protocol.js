@@ -849,6 +849,7 @@ const PlayerStatePacket = function(player) {
 
   this.writeEquipment(player.containerManager.equipment);
   this.writeUInt32(player.getProperty(CONST.PROPERTIES.CAPACITY_MAX));
+  this.writeUInt32(player.getProperty(CONST.PROPERTIES.CAPACITY));
 
   // Write the number of available mounts
   this.writeMounts(player.getProperty(CONST.PROPERTIES.MOUNTS))
@@ -864,8 +865,8 @@ const PlayerStatePacket = function(player) {
   this.writeOutfit(player.getProperty(CONST.PROPERTIES.OUTFIT));
 
   // Write health information
-  this.writeUInt8(player.getProperty(CONST.PROPERTIES.HEALTH));
-  this.writeUInt8(player.getProperty(CONST.PROPERTIES.HEALTH_MAX));
+  this.writeUInt32(player.getProperty(CONST.PROPERTIES.HEALTH));
+  this.writeUInt32(player.getProperty(CONST.PROPERTIES.HEALTH_MAX));
 
   // Conditions
   this.writeUInt8(0);

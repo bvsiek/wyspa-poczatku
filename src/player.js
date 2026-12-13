@@ -151,7 +151,8 @@ Player.prototype.handleLevelChange = function(oldLevel, newLevel) {
 
   this.setProperty(CONST.PROPERTIES.HEALTH_MAX, after.health);
   this.setProperty(CONST.PROPERTIES.MANA_MAX, after.mana);
-  this.setProperty(CONST.PROPERTIES.CAPACITY_MAX, after.capacity);
+  this.setProperty(CONST.PROPERTIES.CAPACITY_MAX, 100 * after.capacity);
+  this.setProperty(CONST.PROPERTIES.CAPACITY, this.getProperty(CONST.PROPERTIES.CAPACITY) + 100 * (after.capacity - before.capacity));
 
   // Advancing adds the gained hitpoints and mana to the current values
   if(newLevel > oldLevel) {
@@ -758,7 +759,14 @@ Player.prototype.changeCapacity = function(value) {
    * Changes the available capacity of a player by a value
    */
 
-  this.setProperty(CONST.PROPERTIES.CAPACITY, this.getProperty(CONST.PROPERTIES.CAPACITY) + value);
+  let capacity = this.getProperty(CONST.PROPERTIES.CAPACITY) + value;
+
+  // Podczas wczytywania postaci (jeszcze nie w świecie gry) ustaw bez wysyłania pakietu
+  if(!this.position || !gameServer.world.creatureHandler.isPlayerOnline(this)) {
+    this.properties.__properties.get(CONST.PROPERTIES.CAPACITY).set(capacity);
+  } else {
+    this.setProperty(CONST.PROPERTIES.CAPACITY, capacity);
+  }
 
   if(!this.containerManager) {
     return;

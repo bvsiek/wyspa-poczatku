@@ -22,12 +22,15 @@ LootHandler.prototype.addLoot = function(corpse) {
    */
 
   // Invalid: too much loot for the container size..
-  if(this.loots.length > corpse.getSize()) {
-    return console.warn("Corpse loot exceeds the corpse size");
-  }
+  let added = 0;
 
   // Add each entry in the loot table
   this.loots.forEach(function(loot) {
+
+    // Corpse is full
+    if(added >= corpse.getSize()) {
+      return;
+    }
 
     // Check the probability
     if(!loot.roll()) {
@@ -49,6 +52,7 @@ LootHandler.prototype.addLoot = function(corpse) {
 
     // Push the loot to the container
     corpse.addFirstEmpty(item);
+    added++;
 
   });
 
